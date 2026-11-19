@@ -267,7 +267,6 @@ MagmaHideout_4F_EventScript_Groudon::
 	removeobject LOCALID_MAGMA_HIDEOUT_4F_GRUNT_3
 	removeobject LOCALID_MAGMA_HIDEOUT_4F_TABITHA
 	setflag FLAG_HIDE_MAGMA_HIDEOUT_GRUNTS
-	goto_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, MagmaHideout_4F_EventScript_HideWailmerGrunt
 	fadescreen FADE_FROM_BLACK
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	applymovement LOCALID_MAGMA_HIDEOUT_4F_RIVAL, Common_Movement_WalkInPlaceFasterRight
@@ -275,12 +274,6 @@ MagmaHideout_4F_EventScript_Groudon::
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, MagmaHideout_4F_EventScript_MayConcern
 	goto_if_eq VAR_RESULT, FEMALE, MagmaHideout_4F_EventScript_BrendanConcern
-	end
-
-MagmaHideout_4F_EventScript_HideWailmerGrunt::
-	setflag FLAG_HIDE_LILYCOVE_WAILMER_GRUNT
-	fadescreen FADE_FROM_BLACK
-	release
 	end
 
 MagmaHideout_4F_EventScript_MayConcern:
@@ -303,6 +296,13 @@ MagmaHideout_4F_EventScript_RivalLeaves:
 	waitmovement 0
 	playse SE_EXIT
 	removeobject LOCALID_MAGMA_HIDEOUT_4F_RIVAL
+	goto_if_set FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, MagmaHideout_4F_EventScript_HideWailmerGrunt
+	waitse
+	releaseall
+	end
+
+MagmaHideout_4F_EventScript_HideWailmerGrunt::
+	setflag FLAG_HIDE_LILYCOVE_WAILMER_GRUNT
 	waitse
 	releaseall
 	end

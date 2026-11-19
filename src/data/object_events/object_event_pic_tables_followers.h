@@ -209,7 +209,7 @@ static const struct SpriteFrameImage sPicTable_PikachuF[] = {
 static const struct SpriteFrameImage sPicTable_PikachuCosplay[] = {
     overworld_ascending_frames(gObjectEventPic_PikachuCosplay, 4, 4),
 };
-/*static const struct SpriteFrameImage sPicTable_PikachuRockStar[] = {
+static const struct SpriteFrameImage sPicTable_PikachuRockStar[] = {
     overworld_ascending_frames(gObjectEventPic_PikachuRockStar, 4, 4),
 };
 static const struct SpriteFrameImage sPicTable_PikachuBelle[] = {

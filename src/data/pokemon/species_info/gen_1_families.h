@@ -3079,26 +3079,10 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             SHADOW_SIZE_M,
             TRACKS_FOOT,
             sAnimTable_Following,
-            gOverworldPalette_Pikachu,
-            gShinyOverworldPalette_Pikachu
-        )
-        OVERWORLD_FEMALE(
-            sPicTable_PikachuCosplay,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
-        FOOTPRINT(Pikachu)
-        OVERWORLD(
-            sPicTable_PikachuCosplay,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following,
             gOverworldPalette_PikachuCosplay,
             gShinyOverworldPalette_PikachuCosplay
         )
+        FOOTPRINT(Pikachu)
         .levelUpLearnset = sPikachuLevelUpLearnset,
         .teachableLearnset = sPikachuTeachableLearnset,
         .formSpeciesIdTable = sPikachuFormSpeciesIdTable,
@@ -3152,23 +3136,6 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-3, 5, SHADOW_SIZE_M)
         OVERWORLD(
-            sPicTable_PikachuCosplay,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following,
-            gOverworldPalette_Pikachu,
-            gShinyOverworldPalette_Pikachu
-        )
-        OVERWORLD_FEMALE(
-            sPicTable_PikachuCosplay,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
-        FOOTPRINT(Pikachu)
-        OVERWORLD(
             sPicTable_PikachuRockStar,
             SIZE_32x32,
             SHADOW_SIZE_M,
@@ -3177,6 +3144,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_PikachuRockStar,
             gShinyOverworldPalette_PikachuRockStar
         )
+        FOOTPRINT(Pikachu)
         .levelUpLearnset = sPikachuLevelUpLearnset,
         .teachableLearnset = sPikachuTeachableLearnset,
         .formSpeciesIdTable = sPikachuFormSpeciesIdTable,
@@ -3231,23 +3199,6 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-3, 5, SHADOW_SIZE_M)
         OVERWORLD(
-            sPicTable_PikachuCosplay,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following,
-            gOverworldPalette_Pikachu,
-            gShinyOverworldPalette_Pikachu
-        )
-        OVERWORLD_FEMALE(
-            sPicTable_PikachuCosplay,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
-        FOOTPRINT(Pikachu)
-        OVERWORLD(
             sPicTable_PikachuBelle,
             SIZE_32x32,
             SHADOW_SIZE_M,
@@ -3256,6 +3207,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_PikachuBelle,
             gShinyOverworldPalette_PikachuBelle
         )
+        FOOTPRINT(Pikachu)
         .levelUpLearnset = sPikachuLevelUpLearnset,
         .teachableLearnset = sPikachuTeachableLearnset,
         .formSpeciesIdTable = sPikachuFormSpeciesIdTable,
@@ -3310,23 +3262,6 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-3, 5, SHADOW_SIZE_M)
         OVERWORLD(
-            sPicTable_PikachuCosplay,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following,
-            gOverworldPalette_Pikachu,
-            gShinyOverworldPalette_Pikachu
-        )
-        OVERWORLD_FEMALE(
-            sPicTable_PikachuCosplay,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
-        FOOTPRINT(Pikachu)
-        OVERWORLD(
             sPicTable_PikachuPopStar,
             SIZE_32x32,
             SHADOW_SIZE_M,
@@ -3335,6 +3270,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_PikachuPopStar,
             gShinyOverworldPalette_PikachuPopStar
         )
+        FOOTPRINT(Pikachu)
         .levelUpLearnset = sPikachuLevelUpLearnset,
         .teachableLearnset = sPikachuTeachableLearnset,
         .formSpeciesIdTable = sPikachuFormSpeciesIdTable,
@@ -3388,23 +3324,6 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-3, 5, SHADOW_SIZE_M)
         OVERWORLD(
-            sPicTable_PikachuCosplay,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following,
-            gOverworldPalette_Pikachu,
-            gShinyOverworldPalette_Pikachu
-        )
-        OVERWORLD_FEMALE(
-            sPicTable_PikachuCosplay,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
-        FOOTPRINT(Pikachu)
-        OVERWORLD(
             sPicTable_PikachuPhD,
             SIZE_32x32,
             SHADOW_SIZE_M,
@@ -3413,6 +3332,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_PikachuPhD,
             gShinyOverworldPalette_PikachuPhD
         )
+        FOOTPRINT(Pikachu)
         .levelUpLearnset = sPikachuLevelUpLearnset,
         .teachableLearnset = sPikachuTeachableLearnset,
         .formSpeciesIdTable = sPikachuFormSpeciesIdTable,
@@ -3466,23 +3386,6 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-3, 5, SHADOW_SIZE_M)
         OVERWORLD(
-            sPicTable_PikachuCosplay,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following,
-            gOverworldPalette_Pikachu,
-            gShinyOverworldPalette_Pikachu
-        )
-        OVERWORLD_FEMALE(
-            sPicTable_PikachuCosplay,
-            SIZE_32x32,
-            SHADOW_SIZE_M,
-            TRACKS_FOOT,
-            sAnimTable_Following
-        )
-        FOOTPRINT(Pikachu)
-        OVERWORLD(
             sPicTable_PikachuLibre,
             SIZE_32x32,
             SHADOW_SIZE_M,
@@ -3491,6 +3394,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
             gOverworldPalette_PikachuLibre,
             gShinyOverworldPalette_PikachuLibre
         )
+        FOOTPRINT(Pikachu)
         .levelUpLearnset = sPikachuLevelUpLearnset,
         .teachableLearnset = sPikachuTeachableLearnset,
         .formSpeciesIdTable = sPikachuFormSpeciesIdTable,
