@@ -363,11 +363,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Gyarados
-Level: 34
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Staryu
-Level: 34
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_CARL_RUSTURF_TUNNEL ===
@@ -3328,11 +3328,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Tentacool
-Level: 33
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Finizen
-Level: 33
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ROLAND ===
@@ -3345,11 +3345,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Binacle
-Level: 34
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Carvanha
-Level: 34
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NOLEN ===
@@ -3362,11 +3362,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Tentacruel
-Level: 34
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Palafin
-Level: 34
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_STAN ===
@@ -3379,11 +3379,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Horsea
-Level: 34
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Corsola
-Level: 34
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BARRY ===
@@ -3591,11 +3591,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Milotic
-Level: 33
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Marin
-Level: 33
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TONY_2 ===
@@ -4714,11 +4714,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Kirlia
-Level: 36
+Level: 44
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Meowstic (M)
-Level: 36
+Level: 44
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_VIRGIL ===
@@ -4731,11 +4731,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Hattrem
-Level: 36
+Level: 44
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Medicham
-Level: 36
+Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BLAKE ===
@@ -4748,11 +4748,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Farigiraf
-Level: 36
+Level: 44
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Indeedee (F)
-Level: 36
+Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_WILLIAM ===
@@ -4915,11 +4915,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Grumpig
-Level: 36
+Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Claydol
-Level: 36
+Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_SAMANTHA ===
@@ -4932,11 +4932,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Xatu
-Level: 36
+Level: 44
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Oranguru
-Level: 36
+Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MAURA ===
@@ -4949,11 +4949,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Kadabra
-Level: 36
+Level: 44
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Oricorio-Pa'u
-Level: 36
+Level: 44
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_KAYLA ===
@@ -8589,11 +8589,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Tropius
-Level: 33
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Excadrill
-Level: 33
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_EDWARDO ===
@@ -9482,11 +9482,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Wailmer
-Level: 34
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Slowpoke
-Level: 34
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRACE ===
@@ -9499,11 +9499,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Wishiwashi
-Level: 34
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Marill
-Level: 34
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TANYA ===
@@ -9516,11 +9516,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Luvdisc
-Level: 34
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Gastrodon-East
-Level: 34
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SHARON ===
@@ -9533,11 +9533,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Lumineon
-Level: 34
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Tatsugiri
-Level: 34
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NIKKI ===
@@ -10273,11 +10273,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Wattrel
-Level: 33
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Machoke
-Level: 33
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DWAYNE ===
@@ -10557,11 +10557,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Manectric
-Level: 33
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Machamp
-Level: 33
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KELVIN ===
@@ -12299,11 +12299,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Gardevoir
-Level: 36
+Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Rabsca
-Level: 36
+Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_LEONARDO ===
@@ -12415,11 +12415,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Starmie
-Level: 36
+Level: 44
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Indeedee (M)
-Level: 36
+Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_KATHLEEN ===
@@ -12432,11 +12432,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Alakazam
-Level: 36
+Level: 44
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Chimecho
-Level: 36
+Level: 45
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CLIFFORD ===
@@ -12449,11 +12449,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Espeon
-Level: 36
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Sigilyph
-Level: 36
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NICHOLAS ===
@@ -12466,11 +12466,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Wobbuffet
-Level: 36
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Slowking
-Level: 36
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_3 ===
@@ -12568,11 +12568,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Bronzong
-Level: 36
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Rabsca
-Level: 36
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRENDAN_EVER_GRANDE_TREECKO ===
@@ -12742,11 +12742,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Staryu
-Level: 34
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Finizen
-Level: 34
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_5 ===
@@ -14888,7 +14888,7 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Altaria
-Level: 32
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Sing
 - Fury Attack
@@ -14896,7 +14896,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Aerial Ace
 
 Camerupt
-Level: 35
+Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Flamethrower
 - Take Down
@@ -15105,11 +15105,11 @@ Double Battle: Yes
 AI: Check Bad Move
 
 Chinchou
-Level: 34
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Carvanha
-Level: 33
+Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_2 ===
@@ -20822,7 +20822,7 @@ Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / Ace Pokemon
 
 Rotom-Fan @ Choice Scarf
-Level: 38
+Level: 46
 Ability: Levitate
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 EVs: 150 SpA / 150 Spe
@@ -20832,7 +20832,7 @@ EVs: 150 SpA / 150 Spe
 - Trick
 
 Porygon2 @ Eviolite
-Level: 38
+Level: 46
 Ability: Download
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 EVs: 150 HP / 150 SpA
@@ -20842,7 +20842,7 @@ EVs: 150 HP / 150 SpA
 - Recover
 
 Lanturn @ Sitrus Berry
-Level: 39
+Level: 47
 Ability: Volt Absorb
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 EVs: 150 HP / 150 Def
@@ -20852,7 +20852,7 @@ EVs: 150 HP / 150 Def
 - Thunder Wave
 
 Klinklang @ Magnet
-Level: 40
+Level: 48
 Ability: Clear Body
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 EVs: 150 Atk / 150 Spe
@@ -20862,7 +20862,7 @@ EVs: 150 Atk / 150 Spe
 - Shift Gear
 
 Vikavolt @ Zoom Lens
-Level: 40
+Level: 48
 Ability: Levitate
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 EVs: 150 HP / 150 SpA
