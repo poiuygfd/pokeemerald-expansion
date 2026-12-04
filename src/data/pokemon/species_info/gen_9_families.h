@@ -5433,7 +5433,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2),
-        .abilities = { ABILITY_STORM_DRAIN, ABILITY_NONE, ABILITY_STORM_DRAIN },
+        .abilities = { ABILITY_SPECIAL_ORDER, ABILITY_SPECIAL_ORDER, ABILITY_SPECIAL_ORDER },
         .bodyColor = BODY_COLOR_RED,
         .speciesName = _("Tatsugiri"),
     #if P_MODIFIED_MEGA_CRIES
@@ -5491,7 +5491,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2),
-        .abilities = { ABILITY_STORM_DRAIN, ABILITY_NONE, ABILITY_STORM_DRAIN },
+        .abilities = { ABILITY_SPECIAL_ORDER, ABILITY_SPECIAL_ORDER, ABILITY_SPECIAL_ORDER },
         .bodyColor = BODY_COLOR_PINK,
         .speciesName = _("Tatsugiri"),
     #if P_MODIFIED_MEGA_CRIES
@@ -5549,7 +5549,7 @@ const struct SpeciesInfo gSpeciesInfoGen9[] =
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_2),
-        .abilities = { ABILITY_STORM_DRAIN, ABILITY_NONE, ABILITY_STORM_DRAIN },
+        .abilities = { ABILITY_SPECIAL_ORDER, ABILITY_SPECIAL_ORDER, ABILITY_SPECIAL_ORDER },
         .bodyColor = BODY_COLOR_YELLOW,
         .speciesName = _("Tatsugiri"),
     #if P_MODIFIED_MEGA_CRIES
