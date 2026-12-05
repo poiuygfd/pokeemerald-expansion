@@ -691,21 +691,6 @@ BattleScript_MoveEffectPsychoShift::
 	updatestatusicon BS_ATTACKER
 	return
 
-BattleScript_MoveEffectSufferStrike::
-	jumpifstatus BS_ATTACKER, STATUS1_NONE, BattleScript_SufferStrikeNoStatus
-	trypsychoshift BattleScript_SufferStrikeNoStatus, BattleScript_SufferStrikeNoStatus
-	copybyte gEffectBattler, gBattlerTarget
-	printfromtable gStatusConditionsStringIds
-	waitmessage B_WAIT_TIME_LONG
-	statusanimation BS_TARGET
-	updatestatusicon BS_TARGET
-	curestatus BS_ATTACKER
-	printfromtable gCureStatusStringIds
-	waitmessage B_WAIT_TIME_LONG
-	updatestatusicon BS_ATTACKER
-BattleScript_SufferStrikeNoStatus::
-	return
-
 BattleScript_ItDoesntAffectScrTarget::
 	printstring STRINGID_ITDOESNTAFFECTSCR
 	waitmessage B_WAIT_TIME_SHORT
@@ -1205,6 +1190,11 @@ BattleScript_Curse::
 	healthbarupdate BS_ATTACKER
 	datahpupdate BS_ATTACKER, ASSURANCE_DOUBLE
 	printstring STRINGID_PKMNLAIDCURSE
+	waitmessage B_WAIT_TIME_LONG
+	goto BattleScript_MoveEnd
+
+BattleScript_Vengeance::
+	printstring STRINGID_PKMNLAIDCURSE2
 	waitmessage B_WAIT_TIME_LONG
 	goto BattleScript_MoveEnd
 

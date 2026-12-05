@@ -55,7 +55,7 @@ AquaHideout_B2F_EventScript_ChoosePartyForMultiBattle::
 	waitmovement 0
 	special SavePlayerParty
 	fadescreen FADE_TO_BLACK
-	special ChooseHalfPartyForBattle
+	choosepartyforbattle 3
 	goto_if_ne VAR_RESULT, 0, AquaHideout_B2F_EventScript_DoWallyMultiBattle
 	special LoadPlayerParty
 	goto AquaHideout_B2F_EventScript_YouCantEscapeThisBattle

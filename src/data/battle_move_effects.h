@@ -1582,13 +1582,11 @@ const struct BattleMoveEffect gBattleMoveEffects[NUM_BATTLE_MOVE_EFFECTS] =
 
     [EFFECT_BEAN_BEAM] =
     {
-        .battleScript = BattleScript_EffectHit,
         .battleTvScore = 0, // TODO: Assign points
     },
 
     [EFFECT_LEADER_SWAP] =
     {
-        .battleScript = BattleScript_EffectLeaderSwap,
         .battleTvScore = 0, // TODO: Assign points
         .encourageEncore = TRUE,
     },
@@ -1605,13 +1603,11 @@ const struct BattleMoveEffect gBattleMoveEffects[NUM_BATTLE_MOVE_EFFECTS] =
 
     [EFFECT_DEPTH_CRUSHER] =
     {
-        .battleScript = BattleScript_EffectHit,
         .battleTvScore = 0, // TODO: Assign points
     },
 
     [EFFECT_VENGEANCE] =
     {
-        .battleScript = BattleScript_EffectVengeance,
         .battleTvScore = 0, // TODO: Assign points
     },
     
@@ -1622,13 +1618,11 @@ const struct BattleMoveEffect gBattleMoveEffects[NUM_BATTLE_MOVE_EFFECTS] =
 
     [EFFECT_TYPE_SWAP_MOVE] =
     {
-        .battleScript = BattleScript_EffectHit,
         .battleTvScore = 0, // TODO: Assign points
     },
 
     [EFFECT_LA_HIDDEN_POWER] =
     {
-        .battleScript = BattleScript_EffectHit,
         .battleTvScore = 1,
     },
 };

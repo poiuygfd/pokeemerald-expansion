@@ -87,7 +87,7 @@ SouthernIsland_Interior_EventScript_ChoosePartyForMultiBattle::
 	waitmovement 0
 	special SavePlayerParty
 	fadescreen FADE_TO_BLACK
-	special ChooseHalfPartyForBattle
+	choosepartyforbattle 3
 	goto_if_ne VAR_RESULT, 0, SouthernIsland_Interior_EventScript_DoStevenMultiBattle
 	special LoadPlayerParty
 	goto SouthernIsland_Interior_EventScript_SaidNo

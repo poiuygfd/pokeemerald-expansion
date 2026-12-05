@@ -591,6 +591,7 @@ extern const u8 BattleScript_MoveEffectPainSplit[];
 extern const u8 BattleScript_MoveEffectHealBell[];
 extern const u8 BattleScript_MoveEffectAromatherapy[];
 extern const u8 BattleScript_Curse[];
+extern const u8 BattleScript_Vengeance[];
 extern const u8 BattleScript_EffectHealingWish[];
 extern const u8 BattleScript_MoveEffectAttract[];
 extern const u8 BattleScript_MegaSolActivatesHealing[];

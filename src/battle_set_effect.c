@@ -422,6 +422,19 @@ static void HandleSetEffectCurse(struct BattleCalcValues *cv, struct SetEffect *
     }
 }
 
+static void HandleSetEffectVengeance(struct BattleCalcValues *cv, struct SetEffect *se)
+{
+    if (gBattleMons[se->effectBattler].volatiles.cursed)
+    {
+        SetEffectFail(BattleScript_ButItFailedRet, cv->isStatusMove);
+    }
+    else if (!cv->onlyChecking)
+    {
+        gBattleMons[se->effectBattler].volatiles.cursed = TRUE;
+        BattleScriptPushAndSet(se->script, BattleScript_Vengeance);
+    }
+}
+
 static void HandleSetEffectGlaiveRush(struct BattleCalcValues *cv, struct SetEffect *se)
 {
     gBattleMons[se->effectBattler].volatiles.glaiveRush = TRUE;
@@ -1112,8 +1125,8 @@ static void HandleSetEffectFling(struct BattleCalcValues *cv, struct SetEffect *
             }
             break;
         case HOLD_EFFECT_MYSTERY_GIFT:
-            flingEffect.moveEffect = MOVE_EFFECT_CONFUSION;
-            SetMoveEffect(cv, &flingEffect);
+            se->moveEffect = MOVE_EFFECT_CONFUSION;
+            SetMoveEffect(cv, se);
             break;
         case HOLD_EFFECT_FLINCH:
             se->moveEffect = MOVE_EFFECT_FLINCH;
@@ -1166,15 +1179,6 @@ static void HandleSetEffectSwamp(struct BattleCalcValues *cv, struct SetEffect *
     gSideTimers[side].swampTimer = 4;
     BattleScriptPush(se->script);
     gBattlescriptCurrInstr = BattleScript_TheSwampActivates;
-}
-
-static void HandleSetEffectSufferStrike(struct BattleCalcValues *cv, struct SetEffect *se)
-{
-    if (!(IsSafeguardProtected(cv->battlerAtk, se->effectBattler, cv->abilities[cv->battlerAtk]) && !se->primary))
-    {
-        BattleScriptPush(se->script);
-        gBattlescriptCurrInstr = BattleScript_MoveEffectSufferStrike;
-    }
 }
 
 static void HandleSetEffectDarknessDive(struct BattleCalcValues *cv, struct SetEffect *se)
@@ -4197,6 +4201,7 @@ static void (*const sSetEffectHandlers[])(struct BattleCalcValues *cv, struct Se
     [MOVE_EFFECT_PREVENT_ESCAPE] = HandleSetEffectPreventEscape,
     [MOVE_EFFECT_NIGHTMARE] = HandleSetEffectNightmare,
     [MOVE_EFFECT_CURSE] = HandleSetEffectCurse,
+    [MOVE_EFFECT_VENGEANCE] = HandleSetEffectVengeance,
     [MOVE_EFFECT_GLAIVE_RUSH] = HandleSetEffectGlaiveRush,
     [MOVE_EFFECT_REMOVE_STATUS] = HandleSetEffectRemoveStatus,
     [MOVE_EFFECT_THRASH] = HandleSetEffectThrash,
@@ -4231,7 +4236,6 @@ static void (*const sSetEffectHandlers[])(struct BattleCalcValues *cv, struct Se
     [MOVE_EFFECT_RAINBOW] = HandleSetEffectRainbow,
     [MOVE_EFFECT_SEA_OF_FIRE] = HandleSetEffectSeaOfFire,
     [MOVE_EFFECT_SWAMP] = HandleSetEffectSwamp,
-    [MOVE_EFFECT_SUFFER_STRIKE] = HandleSetEffectSufferStrike,
     [MOVE_EFFECT_DARKNESS_DIVE] = HandleSetEffectDarknessDive,
     [MOVE_EFFECT_SPEED_SWAP] = HandleSetEffectSpeedSwap,
     [MOVE_EFFECT_SAFEGUARD] = HandleSetEffectSafeguard,

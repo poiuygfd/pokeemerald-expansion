@@ -9391,12 +9391,12 @@ bool32 CanBattlerGetOrLoseItem(enum BattlerId fromBattler, enum BattlerId battle
     else if (holdEffect == HOLD_EFFECT_OGERPON_MASK && GetBaseSpecies(fromSpecies) == SPECIES_OGERPON)
         return FALSE;
     else if (itemId == ITEM_CASTFORMITE && 
-         (GET_BASE_SPECIES_ID(fromSpecies) == SPECIES_CASTFORM_RAINY || GET_BASE_SPECIES_ID(fromSpecies) == SPECIES_CASTFORM_MEGA_RAINY
-         || GET_BASE_SPECIES_ID(fromSpecies) == SPECIES_CASTFORM_SUNNY || GET_BASE_SPECIES_ID(fromSpecies) == SPECIES_CASTFORM_MEGA_SUNNY
-         || GET_BASE_SPECIES_ID(fromSpecies) == SPECIES_CASTFORM_SNOWY || GET_BASE_SPECIES_ID(fromSpecies) == SPECIES_CASTFORM_MEGA_SNOWY))
+         (GetBaseSpecies(fromSpecies) == SPECIES_CASTFORM_RAINY || GetBaseSpecies(fromSpecies) == SPECIES_CASTFORM_MEGA_RAINY
+         || GetBaseSpecies(fromSpecies) == SPECIES_CASTFORM_SUNNY || GetBaseSpecies(fromSpecies) == SPECIES_CASTFORM_MEGA_SUNNY
+         || GetBaseSpecies(fromSpecies) == SPECIES_CASTFORM_SNOWY || GetBaseSpecies(fromSpecies) == SPECIES_CASTFORM_MEGA_SNOWY))
         return FALSE;
     else if (itemId == ITEM_CHARIZARDITE_Z && 
-         (GET_BASE_SPECIES_ID(fromSpecies) == SPECIES_CHARIZARD_MEGA_Z || GET_BASE_SPECIES_ID(fromSpecies) == SPECIES_CHARIZARD_OMEGA_Z))
+         (GetBaseSpecies(fromSpecies) == SPECIES_CHARIZARD_MEGA_Z || GetBaseSpecies(fromSpecies) == SPECIES_CHARIZARD_OMEGA_Z))
         return FALSE;
     else
         return TRUE;

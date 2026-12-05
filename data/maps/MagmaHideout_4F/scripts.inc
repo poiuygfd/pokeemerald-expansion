@@ -96,7 +96,7 @@ MagmaHideout_4FEventScript_MayMultiBattleTreecko::
 	waitmovement 0
 	special SavePlayerParty
 	fadescreen FADE_TO_BLACK
-	special ChooseHalfPartyForBattle
+	choosepartyforbattle 3
 	goto_if_ne VAR_RESULT, 0, MagmaHideout_4FEventScript_DoMayMultiBattleTreecko
 	special LoadPlayerParty
 	goto MagmaHideout_4F_EventScript_MayLoop
@@ -113,7 +113,7 @@ MagmaHideout_4FEventScript_MayMultiBattleTorchic::
 	waitmovement 0
 	special SavePlayerParty
 	fadescreen FADE_TO_BLACK
-	special ChooseHalfPartyForBattle
+	choosepartyforbattle 3
 	goto_if_ne VAR_RESULT, 0, MagmaHideout_4FEventScript_DoMayMultiBattleTorchic
 	special LoadPlayerParty
 	goto MagmaHideout_4F_EventScript_MayLoop
@@ -130,7 +130,7 @@ MagmaHideout_4FEventScript_MayMultiBattleMudkip::
 	waitmovement 0
 	special SavePlayerParty
 	fadescreen FADE_TO_BLACK
-	special ChooseHalfPartyForBattle
+	choosepartyforbattle 3
 	goto_if_ne VAR_RESULT, 0, MagmaHideout_4FEventScript_DoMayMultiBattleMudkip
 	special LoadPlayerParty
 	goto MagmaHideout_4F_EventScript_MayLoop
@@ -147,7 +147,7 @@ MagmaHideout_4FEventScript_BrendanMultiBattleTreecko::
 	waitmovement 0
 	special SavePlayerParty
 	fadescreen FADE_TO_BLACK
-	special ChooseHalfPartyForBattle
+	choosepartyforbattle 3
 	goto_if_ne VAR_RESULT, 0, MagmaHideout_4FEventScript_DoBrendanMultiBattleTreecko
 	special LoadPlayerParty
 	goto MagmaHideout_4F_EventScript_BrendanLoop
@@ -164,7 +164,7 @@ MagmaHideout_4FEventScript_BrendanMultiBattleTorchic::
 	waitmovement 0
 	special SavePlayerParty
 	fadescreen FADE_TO_BLACK
-	special ChooseHalfPartyForBattle
+	choosepartyforbattle 3
 	goto_if_ne VAR_RESULT, 0, MagmaHideout_4FEventScript_DoBrendanMultiBattleTorchic
 	special LoadPlayerParty
 	goto MagmaHideout_4F_EventScript_BrendanLoop
@@ -181,7 +181,7 @@ MagmaHideout_4FEventScript_BrendanMultiBattleMudkip::
 	waitmovement 0
 	special SavePlayerParty
 	fadescreen FADE_TO_BLACK
-	special ChooseHalfPartyForBattle
+	choosepartyforbattle 3
 	goto_if_ne VAR_RESULT, 0, MagmaHideout_4FEventScript_DoBrendanMultiBattleMudkip
 	special LoadPlayerParty
 	goto MagmaHideout_4F_EventScript_BrendanLoop
