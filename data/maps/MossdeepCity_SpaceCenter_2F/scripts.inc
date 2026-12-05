@@ -307,7 +307,9 @@ MossdeepCity_SpaceCenter_2F_EventScript_Maxie::
 	closemessage
 	applymovement LOCALID_SPACE_CENTER_TABITHA, MossdeepCity_SpaceCenter_2F_Movement_PushSteven
 	applymovement LOCALID_SPACE_CENTER_2F_STEVEN, MossdeepCity_SpaceCenter_2F_Movement_BeingPushed
-	waitmovement 0
+	delay 96
+	playse SE_JUMP
+	waitse
 	msgbox MossdeepCity_SpaceCenter_2F_Text_TabithaYourOpponentIsMe, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_SPACE_CENTER_MAXIE, Common_Movement_WalkInPlaceFasterRight
@@ -391,6 +393,7 @@ MossdeepCity_SpaceCenter_2F_Movement_BeingPushed:
 	face_right
 	lock_facing_direction
 	jump_left
+	unlock_facing_direction
 	step_end
 
 MossdeepCity_SpaceCenter_2F_Movement_StevenApproachPlayer:
