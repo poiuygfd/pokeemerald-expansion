@@ -18,6 +18,13 @@ CouncilChambers_OpenDeeperChambers::
 	setflag FLAG_TEMP_1
 	return
 
+CouncilChambers_EventScript_MineableWall::
+	lock
+	fadescreen FADE_TO_BLACK
+	special StartMining
+	release
+	end
+
 CouncilChambers_EventScript_FakemonGiftGiver::
 	lockall
 	faceplayer

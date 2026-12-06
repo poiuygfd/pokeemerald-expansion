@@ -307,9 +307,9 @@ MossdeepCity_SpaceCenter_2F_EventScript_Maxie::
 	closemessage
 	applymovement LOCALID_SPACE_CENTER_TABITHA, MossdeepCity_SpaceCenter_2F_Movement_PushSteven
 	applymovement LOCALID_SPACE_CENTER_2F_STEVEN, MossdeepCity_SpaceCenter_2F_Movement_BeingPushed
-	delay 96
+	delay 80
 	playse SE_LEDGE
-	waitse
+	waitmovement 0
 	msgbox MossdeepCity_SpaceCenter_2F_Text_TabithaYourOpponentIsMe, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_SPACE_CENTER_MAXIE, Common_Movement_WalkInPlaceFasterRight

@@ -2163,7 +2163,7 @@ MatchCall_Text_Wattson_PostRematch::
 	.string "A battle with you is always charged\n"
 	.string "with shocking power!$"
 
-MatchCall_Text_FlanneryMegaRematchCall:
+MatchCall_Text_FlanneryMegaRematchCall::
 	.string "FLANNERY: Is this {PLAYER}?\p"
 	.string "I've heard you've been maturing at\n"
 	.string "an impressive speed, and that you\l"
