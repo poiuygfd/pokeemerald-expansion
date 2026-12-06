@@ -18,9 +18,9 @@ EverGrandeCity_WolfeCave_EventScript_WolfeOfferTrade::
 	specialvar VAR_0x8009, GetInGameTradeSpeciesInfo
 	msgbox EverGrandeCity_WolfeCave_Text_WolfeOfferTrade, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, EverGrandeCity_WolfeCave_EventScript_DeclineTradeWolfe
-	chooseboxmon SELECT_PC_MON_NORMAL
+	chooseboxmon SELECT_PC_MON_TRADE
 	waitstate
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, EverGrandeCity_WolfeCave_EventScript_DeclineTradeWolfe
+	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, EverGrandeCity_WolfeCave_EventScript_DeclineTradeWolfe
 	specialvar VAR_0x800B, GetTradeSpecies
 	special CreateInGameTradePokemon
 	special DoInGameTradeScene

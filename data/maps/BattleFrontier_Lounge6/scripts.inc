@@ -9,9 +9,9 @@ BattleFrontier_Lounge6_EventScript_TraderLeaf::
 	specialvar VAR_0x8009, GetInGameTradeSpeciesInfo
 	msgbox BattleFrontier_Lounge6_Text_NiceToSeeYou, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, BattleFrontier_Lounge6_EventScript_DeclineTradeLeaf
-	chooseboxmon SELECT_PC_MON_NORMAL
+	chooseboxmon SELECT_PC_MON_TRADE
 	waitstate
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, BattleFrontier_Lounge6_EventScript_DeclineTradeLeaf
+	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, BattleFrontier_Lounge6_EventScript_DeclineTradeLeaf
 	specialvar VAR_0x800B, GetTradeSpecies
 	special CreateInGameTradePokemon
 	special DoInGameTradeScene
@@ -28,9 +28,9 @@ BattleFrontier_Lounge6_EventScript_TraderRed::
 	specialvar VAR_0x8009, GetInGameTradeSpeciesInfo
 	msgbox BattleFrontier_Lounge6_Text_RedGreeting, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, BattleFrontier_Lounge6_EventScript_DeclineTradeRed
-	chooseboxmon SELECT_PC_MON_NORMAL
+	chooseboxmon SELECT_PC_MON_TRADE
 	waitstate
-	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, BattleFrontier_Lounge6_EventScript_DeclineTradeRed
+	goto_if_eq VAR_0x8004, PARTY_SLOT_CANCEL, BattleFrontier_Lounge6_EventScript_DeclineTradeRed
 	specialvar VAR_0x800B, GetTradeSpecies
 	special CreateInGameTradePokemon
 	special DoInGameTradeScene

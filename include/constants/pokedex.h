@@ -1332,16 +1332,16 @@ enum NationalDexOrder
     F(YAMASK) \
     F(COFAGRIGUS) \
     F(RUNERIGUS) \
+    F(SIGILYPH) \
     F(BRONZOR) \
     F(BRONZONG) \
-    F(SIGILYPH) \
+    F(ROLYCOLY) \
+    F(CARKOL) \
+    F(COALOSSAL) \
     F(LILEEP) \
     F(CRADILY) \
     F(ANORITH) \
     F(ARMALDO) \
-    F(ROLYCOLY) \
-    F(CARKOL) \
-    F(COALOSSAL) \
     F(VOLTORB) \
     F(ELECTRODE) \
     F(KLINK) \

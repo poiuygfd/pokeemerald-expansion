@@ -22797,7 +22797,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_SMART,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_Present,
+        .battleAnimScript = gBattleAnimMove_SpecialDelivery,
     },
 
     [MOVE_FLORAL_DELIVERY] =
@@ -22822,7 +22822,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_BEAUTY,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_Present,
+        .battleAnimScript = gBattleAnimMove_FloralDelivery,
     },
 
     [MOVE_INFERNAL_DELIVERY] =
@@ -22847,7 +22847,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_COOL,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_Present,
+        .battleAnimScript = gBattleAnimMove_InfernalDelivery,
     },
 
     [MOVE_AQUATIC_DELIVERY] =
@@ -22872,7 +22872,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_BEAUTY,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_Present,
+        .battleAnimScript = gBattleAnimMove_AquaticDelivery,
     },
 
     [MOVE_DIGITAL_DELIVERY] =
@@ -22897,7 +22897,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_SMART,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_Present,
+        .battleAnimScript = gBattleAnimMove_DigitalDelivery,
     },
 
     [MOVE_VENOMOUS_DELIVERY] =
@@ -22922,7 +22922,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_COOL,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_Present,
+        .battleAnimScript = gBattleAnimMove_VenomousDelivery,
     },
 
     [MOVE_FALCON_DELIVERY] =
@@ -22947,7 +22947,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_TOUGH,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_Present,
+        .battleAnimScript = gBattleAnimMove_FalconDelivery,
     },
 
     [MOVE_MINDFUL_DELIVERY] =
@@ -22972,7 +22972,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_SMART,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_Present,
+        .battleAnimScript = gBattleAnimMove_MindfulDelivery,
     },
 
     [MOVE_EARTHEN_DELIVERY] =
@@ -22997,7 +22997,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .contestCategory = CONTEST_CATEGORY_TOUGH,
         .contestComboStarterId = 0,
         .contestComboMoves = {0},
-        .battleAnimScript = gBattleAnimMove_Present,
+        .battleAnimScript = gBattleAnimMove_EarthenDelivery,
     },
 
     [MOVE_FLASH_FREEZE] =

@@ -619,7 +619,6 @@ extern const u8 BattleScript_AbilityPreventsPhasingOut[];
 extern const u8 BattleScript_FinalGambit[];
 extern const u8 BattleScript_Defog[];
 
-extern const u8 BattleScript_MoveEffectSufferStrike[];
 extern const u8 BattleScript_MoveEffectPsychoShift[];
 extern const u8 BattleScript_Bestow[];
 extern const u8 BattleScript_Instruct[];

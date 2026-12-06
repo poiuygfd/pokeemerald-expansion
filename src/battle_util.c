@@ -3476,11 +3476,15 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
             }
             break;
         case ABILITY_OCEAN_BREEZE:
-            if (shouldAbilityTrigger)
+            u32 side = GetBattlerSide(battler);
+            if (shouldAbilityTrigger && !(gSideStatuses[side] & SIDE_STATUS_TAILWIND))
             {
+                gSideStatuses[side] |= SIDE_STATUS_TAILWIND;
+                gSideTimers[side].tailwindTimer = (GetConfig(B_TAILWIND_TURNS) >= GEN_5 ? 4 : 3);
                 BattleScriptCall(BattleScript_OceanBreezeActivates);
                 effect++;
             }
+            break;
         default:
             break;
         }

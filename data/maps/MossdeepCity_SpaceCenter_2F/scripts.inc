@@ -308,7 +308,7 @@ MossdeepCity_SpaceCenter_2F_EventScript_Maxie::
 	applymovement LOCALID_SPACE_CENTER_TABITHA, MossdeepCity_SpaceCenter_2F_Movement_PushSteven
 	applymovement LOCALID_SPACE_CENTER_2F_STEVEN, MossdeepCity_SpaceCenter_2F_Movement_BeingPushed
 	delay 96
-	playse SE_JUMP
+	playse SE_LEDGE
 	waitse
 	msgbox MossdeepCity_SpaceCenter_2F_Text_TabithaYourOpponentIsMe, MSGBOX_DEFAULT
 	closemessage
@@ -410,10 +410,10 @@ MossdeepCity_SpaceCenter_2F_EventScript_ChoosePartyForMultiBattle::
 	choosepartyforbattle 3
 	goto_if_ne VAR_RESULT, 0, MossdeepCity_SpaceCenter_2F_EventScript_DoStevenMultiBattle
 	special LoadPlayerParty
-	goto MossdeepCity_SpaceCenter_2F_EventScript_ReadyForBattlePrompt
+	goto MossdeepCity_SpaceCenter_2F_EventScript_ChoosePartyForMultiBattle
 
 MossdeepCity_SpaceCenter_2F_EventScript_DoStevenMultiBattle::
-	multi_2_vs_2 TRAINER_MAXIE_MOSSDEEP, MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand, TRAINER_TABITHA_MOSSDEEP, MossdeepCity_SpaceCenter_Text_TabithaDefeat, PARTNER_STEVEN
+	multi_2_vs_2 TRAINER_MAXIE_MOSSDEEP, MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand, TRAINER_TABITHA_MOSSDEEP, MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand, PARTNER_STEVEN
 	switch VAR_RESULT
 	case 1, MossdeepCity_SpaceCenter_2F_EventScript_DefeatedMaxieTabitha
 	fadescreen FADE_TO_BLACK
