@@ -1249,7 +1249,7 @@
 #define FLAG_ITEM_SEAFLOOR_CAVERN_PROTECTOR                         0x4AB // Seafloor Cavern Protector
 #define FLAG_ITEM_ROUTE_115_WHIPPED_DREAM                           0x4AC // Route 115 Whipped Dream
 #define FLAG_ITEM_CAVE_OF_ORIGIN_REAPER_CLOTH                       0x4AD // Cave of Origin Reaper Cloth
-#define FLAG_RECEIVED_RAZOR_CLAW                                    0x4AE // Razor Claw Gift
+#define FLAG_RECEIVED_RAZOR_FANG                                    0x4AE // Razor Claw Gift
 #define FLAG_ITEM_METEOR_FALLS_METAL_ALLOY                          0x4AF // Meteor Falls Metal Alloy
 #define FLAG_ITEM_DESERT_UNDERPASS_EXCADRITE                        0x4B0 // Desert Underpass Excadrite
 #define FLAG_UNUSED_0x4B1                                           0x4B1 // Unused Flag

@@ -158,7 +158,7 @@ Route121_SafariZoneEntrance_Text_PCIsFull:
 Route121_SafariZoneEntrance_Text_YouNeedPokeblockCase:
 	.string "Oh!\n"
 	.string "You seem to be without a {POKEBLOCK} CASE.\p"
-	.string "You can still from enter the SAFARI ZONE,\n"
+	.string "You can still enter the SAFARI ZONE,\n"
 	.string "but your SAFARI Game will be much more\l"
 	.string "fruitful if you use {POKEBLOCK}S.\p"
 	.string "You may obtain a {POKEBLOCK} CASE from\n"

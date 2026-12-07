@@ -8,11 +8,11 @@ FortreeCity_House3_EventScript_Maniac::
 FortreeCity_House3_EventScript_SchoolKidM::
 	lock
 	faceplayer
-	goto_if_set FLAG_RECEIVED_RAZOR_CLAW, FortreeCity_House3_EventScript_ReceivedRazorClaw
+	goto_if_set FLAG_RECEIVED_RAZOR_FANG, FortreeCity_House3_EventScript_ReceivedRazorClaw
 	msgbox FortreeCity_House3_Text_OhYouHavePokedex, MSGBOX_DEFAULT
-	giveitem ITEM_RAZOR_CLAW
+	giveitem ITEM_RAZOR_FANG
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_RAZOR_CLAW
+	setflag FLAG_RECEIVED_RAZOR_FANG
 	msgbox FortreeCity_House3_Text_SeeWhatIDidThere, MSGBOX_DEFAULT
 	release
 	end
@@ -36,12 +36,13 @@ FortreeCity_House3_Text_OhYouHavePokedex:
 	.string "What's that thing you have there?\p"
 	.string "… … … … … …\p"
 	.string "Oh, it's called a POKéDEX?\n"
-	.string "It's really clawesome!$"
+	.string "It's really awesome\p"
+	.string "Fangs for showing me!$"
 
 FortreeCity_House3_Text_SeeWhatIDidThere:
 	.string "Heh… See what I did there?\n"
-	.string "“Clawesome”? Cause I…\l"
-	.string "I gave you a claw…?\p"
+	.string "“Fangs for showing me”? Cause…\l"
+	.string "I… I gave you a fang…?\p"
 	.string "…It was funnier in my head.$"
 
 FortreeCity_House3_Text_IWantAPokeDexToo:
