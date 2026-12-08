@@ -139,6 +139,10 @@ Route111_Movement_PlayerFall::
 	walk_fast_down
 	step_end
 
+Route111_EventScript_TryRunerigusEvo::
+	tryspecialevo EVO_TRIGGER_TABLET_CURSE
+	end
+
 Route111_EventScript_Girl::
 	lock
 	faceplayer

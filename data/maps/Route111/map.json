@@ -1302,6 +1302,33 @@
       "var": "VAR_ROUTE111_STATE",
       "var_value": "1",
       "script": "Route111_EventScript_WallyTrigger1"
+    },
+    {
+      "type": "trigger",
+      "x": 30,
+      "y": 99,
+      "elevation": 0,
+      "var": "TRIGGER_RUN_IMMEDIATELY",
+      "var_value": "0",
+      "script": "Route111_EventScript_TryRunerigusEvo"
+    },
+    {
+      "type": "trigger",
+      "x": 31,
+      "y": 99,
+      "elevation": 0,
+      "var": "TRIGGER_RUN_IMMEDIATELY",
+      "var_value": "0",
+      "script": "Route111_EventScript_TryRunerigusEvo"
+    },
+    {
+      "type": "trigger",
+      "x": 32,
+      "y": 99,
+      "elevation": 0,
+      "var": "TRIGGER_RUN_IMMEDIATELY",
+      "var_value": "0",
+      "script": "Route111_EventScript_TryRunerigusEvo"
     }
   ],
   "bg_events": [
