@@ -847,15 +847,15 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Medicham
-Level: 43
+Level: 52
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Glimmora
-Level: 43
+Level: 53
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Mienshao
-Level: 43
+Level: 54
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_VIOLET ===
@@ -1697,19 +1697,19 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Drapion
-Level: 42
+Level: 52
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Yanmega
-Level: 42
+Level: 52
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Wobbuffet
-Level: 42
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Araquanid
-Level: 42
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_ALBERT ===
@@ -1723,15 +1723,15 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Ampharos
-Level: 43
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Coalossal
-Level: 43
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Lopunny
-Level: 43
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_SAMUEL ===
@@ -1745,15 +1745,15 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Bewear
-Level: 42
+Level: 52
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Mawile
-Level: 42
+Level: 52
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Alakazam
-Level: 42
+Level: 52
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_VITO ===
@@ -1767,7 +1767,7 @@ Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / Ace Pokemon
 
 Pidgeot
-Level: 44
+Level: 54
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 150 Atk / 150 SpA / 150 Spe
 - Double-Edge
@@ -1776,7 +1776,7 @@ EVs: 150 Atk / 150 SpA / 150 Spe
 - Roost
 
 Roserade
-Level: 44
+Level: 54
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 150 HP / 150 SpA / 150 Spe
 - Giga Drain
@@ -1785,7 +1785,7 @@ EVs: 150 HP / 150 SpA / 150 Spe
 - Leech Seed
 
 Simisage @ Grass Gem
-Level: 45
+Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 150 Atk / 150 SpA / 150 Spe
 - Energy Ball
@@ -1793,7 +1793,7 @@ EVs: 150 Atk / 150 SpA / 150 Spe
 - Crunch
 
 Simisear @ Fire Gem
-Level: 45
+Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 150 Atk / 150 SpA / 150 Spe
 - Flamethrower
@@ -1801,7 +1801,7 @@ EVs: 150 Atk / 150 SpA / 150 Spe
 - Crunch
 
 Simipour @ Water Gem
-Level: 45
+Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 150 Atk / 150 SpA / 150 Spe
 - Scald
@@ -1809,7 +1809,7 @@ EVs: 150 Atk / 150 SpA / 150 Spe
 - Crunch
 
 Medicham @ Medichamite
-Level: 46
+Level: 56
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 200 Atk / 200 Spe
 - High Jump Kick
@@ -1828,15 +1828,15 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Rotom
-Level: 42
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Golem
-Level: 42
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Klinklang
-Level: 42
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_WILTON_2 ===
@@ -2118,11 +2118,11 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Roserade
-Level: 45
+Level: 55
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Runerigus
-Level: 45
+Level: 55
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_SHANNON ===
@@ -2136,11 +2136,11 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Rhyperior
-Level: 45
+Level: 54
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Claydol
-Level: 45
+Level: 54
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MICHELLE ===
@@ -2154,16 +2154,16 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Torkoal
-Level: 42
+Level: 52
 Ability: Drought
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Lurantis
-Level: 42
+Level: 52
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Gyarados
-Level: 42
+Level: 52
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_CAROLINE ===
@@ -2177,19 +2177,19 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Skarmory
-Level: 42
+Level: 52
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Noivern
-Level: 42
+Level: 52
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Sableye
-Level: 42
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Appletun
-Level: 42
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_JULIE ===
@@ -2203,15 +2203,15 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Sandslash
-Level: 42
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Lucario
-Level: 42
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Aerodactyl
-Level: 42
+Eiscue
+Level: 53
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BROOKE_2 ===
@@ -7125,11 +7125,11 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Slaking
-Level: 43
+Level: 54
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Honchkrow
-Level: 43
+Level: 54
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_KATELYNN ===
@@ -7143,11 +7143,11 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Dondozo
-Level: 43
+Level: 54
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 Gardevoir
-Level: 43
+Level: 54
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_JAYLEN ===
@@ -8847,15 +8847,15 @@ Items: Full Restore
 Double Battle: Yes
 
 Ribombee
-Level: 43
+Level: 52
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Lanturn
-Level: 43
+Level: 53
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Cursola
-Level: 43
+Level: 54
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JANI ===
@@ -10799,7 +10799,7 @@ Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / Ace Pokemon
 
 Delcatty
-Level: 43
+Level: 55
 Ability: Normalize
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 Atk / 150 Spe
@@ -10809,7 +10809,7 @@ EVs: 150 Atk / 150 Spe
 - Last Resort
 
 Roserade @ Black Sludge
-Level: 44
+Level: 55
 Ability: Natural Cure
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 SpA / 150 Spe
@@ -10819,7 +10819,7 @@ EVs: 150 SpA / 150 Spe
 - Toxic
 
 Magnezone @ Air Balloon
-Level: 42
+Level: 53
 Ability: Analytic
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 Def / 150 SpA
@@ -10829,7 +10829,7 @@ EVs: 150 Def / 150 SpA
 - Body Press
 
 Maushold @ Loaded Dice
-Level: 42
+Level: 53
 Ability: Technician
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 Atk / 150 Spe
@@ -10839,7 +10839,7 @@ EVs: 150 Atk / 150 Spe
 - Bullet Seed
 
 Altaria @ Life Orb
-Level: 44
+Level: 57
 Ability: Cloud Nine
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 SpA / 150 Spe
@@ -10849,7 +10849,7 @@ EVs: 150 SpA / 150 Spe
 - Roost
 
 Gallade @ Galladite
-Level: 45
+Level: 58
 Ability: Justified
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 EVs: 150 Atk / 150 Spe
@@ -11452,11 +11452,11 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Crobat
-Level: 43
+Level: 53
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Centiskorch
-Level: 43
+Level: 53
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ISAAC_2 ===
@@ -11635,11 +11635,11 @@ Double Battle: Yes
 AI: Basic Trainer
 
 Heliolisk
-Level: 43
+Level: 53
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 Manectric
-Level: 43
+Level: 53
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GARRISON ===
@@ -12586,7 +12586,7 @@ Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / Ace Pokemon
 
 Gastrodon @ Leftovers
-Level: 43
+Level: 53
 Ability: Storm Drain
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 HP / 150 SpA
@@ -12596,7 +12596,7 @@ EVs: 150 HP / 150 SpA
 - Recover
 
 Breloom @ Loaded Dice
-Level: 43
+Level: 53
 Ability: Technician
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 Atk / 150 Spe
@@ -12606,7 +12606,7 @@ EVs: 150 Atk / 150 Spe
 - Spore
 
 Swellow @ Flame Orb
-Level: 42
+Level: 52
 Ability: Guts
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 Atk / 150 Spe
@@ -12616,7 +12616,7 @@ EVs: 150 Atk / 150 Spe
 - Roost
 
 Indeedee (M) @ Psychic Seed
-Level: 42
+Level: 52
 Ability: Psychic Surge
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 SpA / 150 Spe
@@ -12626,7 +12626,7 @@ EVs: 150 SpA / 150 Spe
 - Dazzling Gleam
 
 Raichu @ Focus Sash
-Level: 44
+Level: 55
 Ability: Lightning Rod
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 EVs: 150 SpA / 150 Spe
@@ -12636,7 +12636,7 @@ EVs: 150 SpA / 150 Spe
 - Light Screen
 
 Blaziken @ Blazikenite
-Level: 45
+Level: 56
 Ability: Blaze
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 EVs: 150 Atk / 150 Spe
@@ -12656,7 +12656,7 @@ Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / Ace Pokemon
 
 Centiskorch @ Shell Bell
-Level: 43
+Level: 53
 Ability: White Smoke
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 HP / 150 Atk
@@ -12666,7 +12666,7 @@ EVs: 150 HP / 150 Atk
 - Coil
 
 Gastrodon @ Leftovers
-Level: 43
+Level: 53
 Ability: Storm Drain
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 HP / 150 SpA
@@ -12676,7 +12676,7 @@ EVs: 150 HP / 150 SpA
 - Recover
 
 Swellow @ Flame Orb
-Level: 42
+Level: 52
 Ability: Guts
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 Atk / 150 Spe
@@ -12686,7 +12686,7 @@ EVs: 150 Atk / 150 Spe
 - Roost
 
 Indeedee (M) @ Psychic Seed
-Level: 42
+Level: 52
 Ability: Psychic Surge
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 SpA / 150 Spe
@@ -12696,7 +12696,7 @@ EVs: 150 SpA / 150 Spe
 - Dazzling Gleam
 
 Raichu @ Focus Sash
-Level: 44
+Level: 55
 Ability: Lightning Rod
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 EVs: 150 SpA / 150 Spe
@@ -12706,7 +12706,7 @@ EVs: 150 SpA / 150 Spe
 - Light Screen
 
 Sceptile @ Sceptilite
-Level: 45
+Level: 56
 Ability: Overgrow
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 EVs: 150 SpA / 150 Spe
@@ -12819,7 +12819,7 @@ Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / Ace Pokemon
 
 Breloom @ Loaded Dice
-Level: 43
+Level: 53
 Ability: Technician
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 Atk / 150 Spe
@@ -12829,7 +12829,7 @@ EVs: 150 Atk / 150 Spe
 - Spore
 
 Centiskorch @ Shell Bell
-Level: 43
+Level: 53
 Ability: White Smoke
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 HP / 150 Atk
@@ -12839,7 +12839,7 @@ EVs: 150 HP / 150 Atk
 - Coil
 
 Swellow @ Flame Orb
-Level: 42
+Level: 52
 Ability: Guts
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 Atk / 150 Spe
@@ -12849,7 +12849,7 @@ EVs: 150 Atk / 150 Spe
 - Roost
 
 Indeedee (M) @ Psychic Seed
-Level: 42
+Level: 52
 Ability: Psychic Surge
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 SpA / 150 Spe
@@ -12859,7 +12859,7 @@ EVs: 150 SpA / 150 Spe
 - Dazzling Gleam
 
 Raichu @ Focus Sash
-Level: 44
+Level: 55
 Ability: Lightning Rod
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 EVs: 150 SpA / 150 Spe
@@ -12869,7 +12869,7 @@ EVs: 150 SpA / 150 Spe
 - Light Screen
 
 Swampert @ Swampertite
-Level: 45
+Level: 56
 Ability: Torrent
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 EVs: 150 Atk / 150 Spe
@@ -12889,7 +12889,7 @@ Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / Ace Pokemon
 
 Centiskorch @ Shell Bell
-Level: 43
+Level: 53
 Ability: White Smoke
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 HP / 150 Atk
@@ -12899,7 +12899,7 @@ EVs: 150 HP / 150 Atk
 - Coil
 
 Gastrodon @ Leftovers
-Level: 43
+Level: 53
 Ability: Storm Drain
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 HP / 150 SpA
@@ -12909,7 +12909,7 @@ EVs: 150 HP / 150 SpA
 - Recover
 
 Swellow @ Flame Orb
-Level: 42
+Level: 52
 Ability: Guts
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 Atk / 150 Spe
@@ -12919,7 +12919,7 @@ EVs: 150 Atk / 150 Spe
 - Roost
 
 Indeedee (F) @ Psychic Seed
-Level: 42
+Level: 52
 Ability: Psychic Surge
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 HP / 150 SpA
@@ -12929,7 +12929,7 @@ EVs: 150 HP / 150 SpA
 - Charm
 
 Raichu @ Focus Sash
-Level: 44
+Level: 55
 Ability: Lightning Rod
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 EVs: 150 SpA / 150 Spe
@@ -12939,7 +12939,7 @@ EVs: 150 SpA / 150 Spe
 - Light Screen
 
 Sceptile @ Sceptilite
-Level: 45
+Level: 56
 Ability: Overgrow
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 EVs: 150 SpA / 150 Spe
@@ -16610,7 +16610,7 @@ Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / Ace Pokemon
 
 Gastrodon @ Leftovers
-Level: 43
+Level: 53
 Ability: Storm Drain
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 HP / 150 SpA
@@ -16620,7 +16620,7 @@ EVs: 150 HP / 150 SpA
 - Recover
 
 Breloom @ Loaded Dice
-Level: 43
+Level: 53
 Ability: Technician
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 Atk / 150 Spe
@@ -16630,7 +16630,7 @@ EVs: 150 Atk / 150 Spe
 - Spore
 
 Swellow @ Flame Orb
-Level: 42
+Level: 52
 Ability: Guts
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 Atk / 150 Spe
@@ -16640,7 +16640,7 @@ EVs: 150 Atk / 150 Spe
 - Roost
 
 Indeedee (F) @ Psychic Seed
-Level: 42
+Level: 52
 Ability: Psychic Surge
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 HP / 150 SpA
@@ -16650,7 +16650,7 @@ EVs: 150 HP / 150 SpA
 - Charm
 
 Raichu @ Focus Sash
-Level: 44
+Level: 55
 Ability: Lightning Rod
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 EVs: 150 SpA / 150 Spe
@@ -16660,7 +16660,7 @@ EVs: 150 SpA / 150 Spe
 - Light Screen
 
 Blaziken @ Blazikenite
-Level: 45
+Level: 56
 Ability: Blaze
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 EVs: 150 Atk / 150 Spe
@@ -16680,7 +16680,7 @@ Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability / Ace Pokemon
 
 Breloom @ Loaded Dice
-Level: 43
+Level: 53
 Ability: Technician
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 Atk / 150 Spe
@@ -16690,7 +16690,7 @@ EVs: 150 Atk / 150 Spe
 - Spore
 
 Centiskorch @ Shell Bell
-Level: 43
+Level: 53
 Ability: White Smoke
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 HP / 150 Atk
@@ -16700,7 +16700,7 @@ EVs: 150 HP / 150 Atk
 - Coil
 
 Swellow @ Flame Orb
-Level: 42
+Level: 52
 Ability: Guts
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 Atk / 150 Spe
@@ -16710,7 +16710,7 @@ EVs: 150 Atk / 150 Spe
 - Roost
 
 Indeedee (F) @ Psychic Seed
-Level: 42
+Level: 52
 Ability: Psychic Surge
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 EVs: 150 HP / 150 SpA
@@ -16720,7 +16720,7 @@ EVs: 150 HP / 150 SpA
 - Charm
 
 Raichu @ Focus Sash
-Level: 44
+Level: 55
 Ability: Lightning Rod
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 EVs: 150 SpA / 150 Spe
@@ -16730,7 +16730,7 @@ EVs: 150 SpA / 150 Spe
 - Light Screen
 
 Swampert @ Swampertite
-Level: 45
+Level: 56
 Ability: Torrent
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 EVs: 150 Atk / 150 Spe

@@ -3,7 +3,6 @@
   "name": "VictoryRoad_1F",
   "layout": "LAYOUT_VICTORY_ROAD_1F",
   "music": "MUS_VICTORY_ROAD",
-  "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_VICTORY_ROAD",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
@@ -16,17 +15,18 @@
   "connections": null,
   "object_events": [
     {
+      "local_id": "LOCALID_VICTORY_ROAD_VITO",
       "graphics_id": "OBJ_EVENT_GFX_MAN_3",
-      "x": 40,
+      "x": 39,
       "y": 5,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "1",
-      "script": "VictoryRoad_B2F_EventScript_Vito",
-      "flag": "0"
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "VictoryRoad_1F_EventScript_VitoPostBattle",
+      "flag": "FLAG_HIDE_VICTORY_ROAD_VITO"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_WOMAN_5",
@@ -57,10 +57,10 @@
     {
       "local_id": "LOCALID_VICTORY_ROAD_ENTRANCE_WALLY",
       "graphics_id": "OBJ_EVENT_GFX_WALLY",
-      "x": 12,
-      "y": 25,
+      "x": 31,
+      "y": 14,
       "elevation": 4,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -174,8 +174,8 @@
   "coord_events": [
     {
       "type": "trigger",
-      "x": 2,
-      "y": 23,
+      "x": 30,
+      "y": 7,
       "elevation": 4,
       "var": "VAR_VICTORY_ROAD_1F_STATE",
       "var_value": "0",
@@ -183,12 +183,48 @@
     },
     {
       "type": "trigger",
-      "x": 3,
-      "y": 23,
+      "x": 31,
+      "y": 7,
       "elevation": 4,
       "var": "VAR_VICTORY_ROAD_1F_STATE",
       "var_value": "0",
       "script": "VictoryRoad_1F_EventScript_WallyBattleTrigger2"
+    },
+    {
+      "type": "trigger",
+      "x": 32,
+      "y": 7,
+      "elevation": 0,
+      "var": "VAR_VICTORY_ROAD_1F_STATE",
+      "var_value": "0",
+      "script": "VictoryRoad_1F_EventScript_WallyBattleTrigger3"
+    },
+    {
+      "type": "trigger",
+      "x": 36,
+      "y": 3,
+      "elevation": 0,
+      "var": "VAR_VICTORY_ROAD_1F_STATE",
+      "var_value": "1",
+      "script": "VictoryRoad_1F_EventScript_VitoBattleTrigger1"
+    },
+    {
+      "type": "trigger",
+      "x": 36,
+      "y": 4,
+      "elevation": 0,
+      "var": "VAR_VICTORY_ROAD_1F_STATE",
+      "var_value": "1",
+      "script": "VictoryRoad_1F_EventScript_VitoBattleTrigger2"
+    },
+    {
+      "type": "trigger",
+      "x": 36,
+      "y": 5,
+      "elevation": 0,
+      "var": "VAR_VICTORY_ROAD_1F_STATE",
+      "var_value": "1",
+      "script": "VictoryRoad_1F_EventScript_VitoBattleTrigger3"
     }
   ],
   "bg_events": [
@@ -200,5 +236,6 @@
       "item": "ITEM_PP_UP",
       "flag": "FLAG_HIDDEN_ITEM_VICTORY_ROAD_1F_ULTRA_BALL"
     }
-  ]
+  ],
+  "region": "REGION_HOENN"
 }

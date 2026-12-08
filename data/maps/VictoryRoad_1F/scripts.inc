@@ -1,25 +1,8 @@
 VictoryRoad_1F_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, VictoryRoad_1F_OnTransition
 	.byte 0
-
-VictoryRoad_1F_OnTransition:
-	call_if_eq VAR_VICTORY_ROAD_1F_STATE, 1, VictoryRoad_1F_EventScript_SetEntranceWallyPos1
-	call_if_eq VAR_VICTORY_ROAD_1F_STATE, 2, VictoryRoad_1F_EventScript_SetEntranceWallyPos2
-	end
-
-VictoryRoad_1F_EventScript_SetEntranceWallyPos1::
-	setobjectxyperm LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, 2, 24
-	setobjectmovementtype LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, MOVEMENT_TYPE_FACE_DOWN
-	return
-
-VictoryRoad_1F_EventScript_SetEntranceWallyPos2::
-	setobjectxyperm LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, 3, 24
-	setobjectmovementtype LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, MOVEMENT_TYPE_FACE_DOWN
-	return
 
 VictoryRoad_1F_EventScript_WallyBattleTrigger1::
 	lockall
-	setvar VAR_0x8008, 1
 	addobject LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
 	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, VictoryRoad_1F_Movement_WallyApproachPlayer1
 	waitmovement 0
@@ -28,9 +11,16 @@ VictoryRoad_1F_EventScript_WallyBattleTrigger1::
 
 VictoryRoad_1F_EventScript_WallyBattleTrigger2::
 	lockall
-	setvar VAR_0x8008, 2
 	addobject LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
 	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, VictoryRoad_1F_Movement_WallyApproachPlayer2
+	waitmovement 0
+	goto VictoryRoad_1F_EventScript_WallyEntranceBattle
+	end
+
+VictoryRoad_1F_EventScript_WallyBattleTrigger3::
+	lockall
+	addobject LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
+	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, VictoryRoad_1F_Movement_WallyApproachPlayer3
 	waitmovement 0
 	goto VictoryRoad_1F_EventScript_WallyEntranceBattle
 	end
@@ -41,38 +31,51 @@ VictoryRoad_1F_EventScript_WallyEntranceBattle::
 	msgbox VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_WALLY_VR_1, VictoryRoad_1F_Text_WallyEntranceDefeat
 	msgbox VictoryRoad_1F_Text_WallyPostEntranceBattle, MSGBOX_DEFAULT
-	clearflag FLAG_HIDE_VICTORY_ROAD_ENTRANCE_WALLY
-	copyobjectxytoperm LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
+	closemessage
 	setflag FLAG_DEFEATED_WALLY_VICTORY_ROAD
-	copyvar VAR_VICTORY_ROAD_1F_STATE, VAR_0x8008
+	setvar VAR_VICTORY_ROAD_1F_STATE, 1
+	applymovement LOCALID_VICTORY_ROAD_ENTRANCE_WALLY, VictoryRoad_1F_Movement_WallyLeave
+	waitmovement 0
+	removeobject LOCALID_VICTORY_ROAD_ENTRANCE_WALLY
 	releaseall
 	end
 
 VictoryRoad_1F_Movement_WallyApproachPlayer1:
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
 	walk_left
 	walk_up
 	step_end
 
 VictoryRoad_1F_Movement_WallyApproachPlayer2:
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
-	walk_left
 	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+VictoryRoad_1F_Movement_WallyApproachPlayer3:
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_right
+	walk_up
+	step_end
+
+VictoryRoad_1F_Movement_WallyLeave:
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
 	step_end
 
 @ This Wally appears near the entrance once his battle is triggered and remains there until the Hall of Fame is entered
@@ -92,6 +95,70 @@ VictoryRoad_1F_EventScript_RematchWally::
 	trainerbattle_rematch TRAINER_WALLY_VR_2, VictoryRoad_1F_Text_WallyIntro, VictoryRoad_1F_Text_WallyDefeat
 	msgbox VictoryRoad_1F_Text_WallyPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+VictoryRoad_1F_EventScript_VitoBattleTrigger1::
+	lockall
+	addobject LOCALID_VICTORY_ROAD_VITO
+	playse SE_EXIT
+	waitse
+	delay 10
+	applymovement LOCALID_VICTORY_ROAD_VITO, VictoryRoad_1F_Movement_VitoApproachPlayer1
+	waitmovement 0
+	goto VictoryRoad_1F_EventScript_VitoBattle
+	end
+
+VictoryRoad_1F_EventScript_VitoBattleTrigger2::
+	lockall
+	addobject LOCALID_VICTORY_ROAD_VITO
+	playse SE_EXIT
+	waitse
+	delay 10
+	applymovement LOCALID_VICTORY_ROAD_VITO, VictoryRoad_1F_Movement_VitoApproachPlayer2
+	waitmovement 0
+	goto VictoryRoad_1F_EventScript_VitoBattle
+	end
+
+VictoryRoad_1F_EventScript_VitoBattleTrigger3::
+	lockall
+	addobject LOCALID_VICTORY_ROAD_VITO
+	playse SE_EXIT
+	waitse
+	delay 10
+	applymovement LOCALID_VICTORY_ROAD_VITO, VictoryRoad_1F_Movement_VitoApproachPlayer3
+	waitmovement 0
+	goto VictoryRoad_1F_EventScript_VitoBattle
+	end
+
+VictoryRoad_1F_EventScript_VitoBattle::
+	msgbox VictoryRoad_B2F_Text_VitoIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_VITO, VictoryRoad_B2F_Text_VitoDefeat
+	msgbox VictoryRoad_B2F_Text_VitoPostBattle, MSGBOX_DEFAULT
+	setvar VAR_VICTORY_ROAD_1F_STATE, 2
+	setflag FLAG_HIDE_VICTORY_ROAD_VITO
+	releaseall
+	end
+
+VictoryRoad_1F_EventScript_VitoPostBattle::
+	msgbox VictoryRoad_B2F_Text_VitoPostBattle, MSGBOX_NPC
+	end
+
+VictoryRoad_1F_Movement_VitoApproachPlayer1:
+	walk_up
+	walk_up
+	walk_left
+	walk_left
+	step_end
+
+VictoryRoad_1F_Movement_VitoApproachPlayer2:
+	walk_up
+	walk_left
+	walk_left
+	step_end
+
+VictoryRoad_1F_Movement_VitoApproachPlayer3:
+	walk_left
+	walk_left
+	step_end
 
 VictoryRoad_1F_EventScript_Edgar::
 	trainerbattle_single TRAINER_EDGAR, VictoryRoad_1F_Text_EdgarIntro, VictoryRoad_1F_Text_EdgarDefeat
