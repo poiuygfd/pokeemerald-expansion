@@ -4,7 +4,7 @@ GraniteCave_B2F_MapScripts::
 	.byte 0
 
 GraniteCave_B2F_OnTransition:
-	call_if_set FLAG_IS_CHAMPION, GraniteCave_B2F_EventScript_TryShowDiancie
+	call_if_set FLAG_BADGE08_GET, GraniteCave_B2F_EventScript_TryShowDiancie
 	end
 
 GraniteCave_B2F_EventScript_TryShowDiancie::

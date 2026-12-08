@@ -466,7 +466,7 @@ ContestHall_EventScript_AudienceReactToContestant::
 	applymovement LOCALID_CONTEST_AUDIENCE_5, ContestHall_Movement_AudienceMemberLookRight
 	applymovement LOCALID_CONTEST_AUDIENCE_2, ContestHall_Movement_AudienceMemberLookDown
 	applymovement LOCALID_CONTEST_AUDIENCE_3, ContestHall_Movement_AudienceMemberLookRight
-	applymovement LOCALID_CONTEST_MELOETTA, ContestHall_Movement_AudienceMemberLookLeft
+	call_if_unset FLAG_HIDE_CONTEST_MELOETTA, ContestHall_EventScript_MeloettaLookLeft
 	waitmovement 0
 	applymovement LOCALID_CONTEST_MC, ContestHall_Movement_AudienceMemberLookRight
 	waitmovement 0
@@ -718,6 +718,10 @@ ContestHall_EventScript_TryDisplayHeartAudienceMember8::
 ContestHall_EventScript_AudienceMember8AlreadyEmoted::
 	return
 
+ContestHall_EventScript_MeloettaLookLeft::
+	applymovement LOCALID_CONTEST_MELOETTA, ContestHall_Movement_AudienceMemberLookLeft
+	return
+
 ContestHall_EventScript_ContestantReturn::
 	closemessage
 	release
@@ -938,7 +942,7 @@ ContestHall_EventScript_AudienceLookAround::
 	applymovement LOCALID_CONTEST_AUDIENCE_5, ContestHall_Movement_AudienceMemberLookRight
 	applymovement LOCALID_CONTEST_AUDIENCE_2, ContestHall_Movement_AudienceMemberLookDown
 	applymovement LOCALID_CONTEST_AUDIENCE_3, ContestHall_Movement_AudienceMemberLookRight
-	applymovement LOCALID_CONTEST_MELOETTA, ContestHall_Movement_AudienceMemberLookLeft
+	call_if_unset FLAG_HIDE_CONTEST_MELOETTA, ContestHall_EventScript_MeloettaLookLeft
 	delay 30
 	applymovement LOCALID_CONTEST_AUDIENCE_6, ContestHall_Movement_AudienceMemberLookLeft
 	applymovement LOCALID_CONTEST_AUDIENCE_7, ContestHall_Movement_AudienceMemberLookDown

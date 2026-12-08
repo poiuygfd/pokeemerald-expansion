@@ -38,7 +38,8 @@ extern const u8 EventScript_SprayWoreOff[];
 
 #define MAX_ENCOUNTER_RATE 2880
 
-#define NUM_FEEBAS_SPOTS 6
+// Doubled from 6 to 12 for this game just to make the process less tedious while still keeping the spirit of the original gimmick
+#define NUM_FEEBAS_SPOTS 8
 
 // Number of accessible fishing spots in each section of Route 119
 // Each section is an area of the route between the y coordinates in sRoute119WaterTileData
@@ -129,8 +130,9 @@ bool8 CheckFeebasAtCoords(s16 x, s16 y)
             route119Section = 2;
 
         // 50% chance of encountering Feebas (assuming this is a Feebas spot)
-        if (Random() % 100 > 49)
-            return FALSE;
+        // Hoping that by commenting this out we can make Feebas guaranteed, just to make the process a little less tedious
+        //if (Random() % 100 > 49)
+            //return FALSE;
 
         FeebasSeedRng(gSaveBlock1Ptr->dewfordTrends[0].rand);
 
