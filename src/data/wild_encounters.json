@@ -45747,29 +45747,29 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_TENTACRUEL"
               },
               {
-                "min_level": 20,
+                "min_level": 30,
                 "max_level": 40,
-                "species": "SPECIES_BIBAREL"
+                "species": "SPECIES_WAILMER"
               },
               {
-                "min_level": 15,
-                "max_level": 45,
-                "species": "SPECIES_SKRELP"
+                "min_level": 30,
+                "max_level": 40,
+                "species": "SPECIES_FINIZEN"
               },
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_PELIPPER"
               },
               {
-                "min_level": 20,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_KILOWATTREL"
               }
             ]
           },
@@ -45812,19 +45812,19 @@
                 "species": "SPECIES_BASCULIN_BLUE_STRIPED"
               },
               {
-                "min_level": 20,
-                "max_level": 40,
+                "min_level": 25,
+                "max_level": 50,
                 "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               }
             ]
           }
@@ -45836,29 +45836,29 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_TENTACRUEL"
               },
               {
-                "min_level": 20,
+                "min_level": 30,
                 "max_level": 40,
-                "species": "SPECIES_BIBAREL"
+                "species": "SPECIES_WAILMER"
               },
               {
-                "min_level": 15,
-                "max_level": 45,
-                "species": "SPECIES_SKRELP"
+                "min_level": 30,
+                "max_level": 40,
+                "species": "SPECIES_FINIZEN"
               },
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_PELIPPER"
               },
               {
-                "min_level": 20,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_KILOWATTREL"
               }
             ]
           },
@@ -45901,19 +45901,19 @@
                 "species": "SPECIES_BASCULIN_BLUE_STRIPED"
               },
               {
-                "min_level": 20,
-                "max_level": 40,
+                "min_level": 25,
+                "max_level": 50,
                 "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               }
             ]
           }
@@ -45925,29 +45925,29 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_FRILLISH"
+                "species": "SPECIES_JELLICENT"
               },
               {
-                "min_level": 20,
+                "min_level": 30,
                 "max_level": 40,
-                "species": "SPECIES_BIBAREL"
+                "species": "SPECIES_WAILMER"
               },
               {
-                "min_level": 15,
-                "max_level": 45,
-                "species": "SPECIES_SKRELP"
+                "min_level": 30,
+                "max_level": 40,
+                "species": "SPECIES_FINIZEN"
               },
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_PELIPPER"
               },
               {
-                "min_level": 20,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_KILOWATTREL"
               }
             ]
           },
@@ -45990,19 +45990,19 @@
                 "species": "SPECIES_BASCULIN_BLUE_STRIPED"
               },
               {
-                "min_level": 20,
-                "max_level": 40,
+                "min_level": 25,
+                "max_level": 50,
                 "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               }
             ]
           }
@@ -46014,29 +46014,29 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_FRILLISH"
+                "species": "SPECIES_JELLICENT"
               },
               {
-                "min_level": 20,
+                "min_level": 30,
                 "max_level": 40,
-                "species": "SPECIES_BIBAREL"
+                "species": "SPECIES_WAILMER"
               },
               {
-                "min_level": 15,
-                "max_level": 45,
-                "species": "SPECIES_SKRELP"
+                "min_level": 30,
+                "max_level": 40,
+                "species": "SPECIES_FINIZEN"
               },
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_PELIPPER"
               },
               {
-                "min_level": 20,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_KILOWATTREL"
               }
             ]
           },
@@ -46079,19 +46079,19 @@
                 "species": "SPECIES_BASCULIN_BLUE_STRIPED"
               },
               {
-                "min_level": 20,
-                "max_level": 40,
+                "min_level": 25,
+                "max_level": 50,
                 "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               }
             ]
           }
@@ -46103,29 +46103,29 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_TENTACRUEL"
               },
               {
-                "min_level": 20,
+                "min_level": 30,
                 "max_level": 40,
-                "species": "SPECIES_BIBAREL"
+                "species": "SPECIES_WAILMER"
               },
               {
-                "min_level": 15,
-                "max_level": 45,
-                "species": "SPECIES_SKRELP"
+                "min_level": 30,
+                "max_level": 40,
+                "species": "SPECIES_FINIZEN"
               },
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_PELIPPER"
               },
               {
-                "min_level": 20,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_KILOWATTREL"
               }
             ]
           },
@@ -46168,19 +46168,19 @@
                 "species": "SPECIES_BASCULIN_BLUE_STRIPED"
               },
               {
-                "min_level": 20,
-                "max_level": 40,
+                "min_level": 25,
+                "max_level": 50,
                 "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               }
             ]
           }
@@ -46192,29 +46192,29 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_TENTACOOL"
+                "species": "SPECIES_TENTACRUEL"
               },
               {
-                "min_level": 20,
+                "min_level": 30,
                 "max_level": 40,
-                "species": "SPECIES_BIBAREL"
+                "species": "SPECIES_WAILMER"
               },
               {
-                "min_level": 15,
-                "max_level": 45,
-                "species": "SPECIES_SKRELP"
+                "min_level": 30,
+                "max_level": 40,
+                "species": "SPECIES_FINIZEN"
               },
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_PELIPPER"
               },
               {
-                "min_level": 20,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_KILOWATTREL"
               }
             ]
           },
@@ -46257,19 +46257,19 @@
                 "species": "SPECIES_BASCULIN_BLUE_STRIPED"
               },
               {
-                "min_level": 20,
-                "max_level": 40,
+                "min_level": 25,
+                "max_level": 50,
                 "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               }
             ]
           }
@@ -46281,29 +46281,29 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_FRILLISH"
+                "species": "SPECIES_JELLICENT"
               },
               {
-                "min_level": 20,
+                "min_level": 30,
                 "max_level": 40,
-                "species": "SPECIES_BIBAREL"
+                "species": "SPECIES_WAILMER"
               },
               {
-                "min_level": 15,
-                "max_level": 45,
-                "species": "SPECIES_SKRELP"
+                "min_level": 30,
+                "max_level": 40,
+                "species": "SPECIES_FINIZEN"
               },
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_PELIPPER"
               },
               {
-                "min_level": 20,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_KILOWATTREL"
               }
             ]
           },
@@ -46346,19 +46346,19 @@
                 "species": "SPECIES_BASCULIN_BLUE_STRIPED"
               },
               {
-                "min_level": 20,
-                "max_level": 40,
+                "min_level": 25,
+                "max_level": 50,
                 "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               }
             ]
           }
@@ -46370,29 +46370,29 @@
             "encounter_rate": 4,
             "mons": [
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_FRILLISH"
+                "species": "SPECIES_JELLICENT"
               },
               {
-                "min_level": 20,
+                "min_level": 30,
                 "max_level": 40,
-                "species": "SPECIES_BIBAREL"
+                "species": "SPECIES_WAILMER"
               },
               {
-                "min_level": 15,
-                "max_level": 45,
-                "species": "SPECIES_SKRELP"
+                "min_level": 30,
+                "max_level": 40,
+                "species": "SPECIES_FINIZEN"
               },
               {
-                "min_level": 15,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_PELIPPER"
               },
               {
-                "min_level": 20,
+                "min_level": 35,
                 "max_level": 45,
-                "species": "SPECIES_VELUZA"
+                "species": "SPECIES_KILOWATTREL"
               }
             ]
           },
@@ -46435,19 +46435,19 @@
                 "species": "SPECIES_BASCULIN_BLUE_STRIPED"
               },
               {
-                "min_level": 20,
-                "max_level": 40,
+                "min_level": 25,
+                "max_level": 50,
                 "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               },
               {
-                "min_level": 35,
-                "max_level": 45,
-                "species": "SPECIES_BASCULEGION"
+                "min_level": 25,
+                "max_level": 50,
+                "species": "SPECIES_BASCULIN_WHITE_STRIPED"
               }
             ]
           }
