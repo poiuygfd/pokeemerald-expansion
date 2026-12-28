@@ -33,6 +33,7 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_ShowDiploma::
 LilycoveCity_CoveLilyMotel_2F_EventScript_CharizardFan::
 	lock
 	faceplayer
+	setspeaker SP_NAME_ZARD_FAN
 	goto_if_set FLAG_RECEIVED_CHARIZARDITE_Z, LilycoveCity_CoveLilyMotel_2F_EventScript_NeedToTrain
 	goto_if_set FLAG_DEFEATED_CHARIZARD_FAN, LilycoveCity_CoveLilyMotel_2F_EventScript_RecieveMegaStone
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_TheNo1CharizardFan, MSGBOX_YESNO
@@ -49,8 +50,10 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_CharizardFanSaidNo::
 	goto_if_unset FLAG_SYS_GAME_CLEAR, LilycoveCity_CoveLilyMotel_2F_EventScript_CharizardFanSaidNoPreLeague
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_Preposterous, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_CHARIZARD_FAN_X_MEGA, LilycoveCity_CoveLilyMotel_2F_Text_CharizardFanDefeated1
+	setspeaker SP_NAME_ZARD_FAN
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_MoreWhereThatCameFrom, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_CHARIZARD_FAN_Y_MEGA, LilycoveCity_CoveLilyMotel_2F_Text_CharizardFanDefeated2
+	setspeaker SP_NAME_ZARD_FAN
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_UtterDisbelief, MSGBOX_DEFAULT
 	applymovement LOCALID_COVE_LILY_GAME_DESIGNER, LilycoveCity_CoveLilyMotel_2F_Movement_ShockRight
 	applymovement LOCALID_COVE_LILY_GRAPHICS_ARTIST, LilycoveCity_CoveLilyMotel_2F_Movement_ShockRight
@@ -72,6 +75,7 @@ LilycoveCity_CoveLilyMotel_2F_EventScript_CharizardFanSaidNo::
 	msgbox LilycoveCity_CoveLilyMotel_2F_Text_YouLeaveMeNoChoice, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_CHARIZARD_FAN_Z_MEGA, LilycoveCity_CoveLilyMotel_2F_Text_CharizardFanDefeated3
 	setflag FLAG_DEFEATED_CHARIZARD_FAN
+	setspeaker SP_NAME_ZARD_FAN
 	applymovement LOCALID_COVE_LILY_GAME_DESIGNER, Common_Movement_FaceLeft
 	applymovement LOCALID_COVE_LILY_WOMAN, Common_Movement_FaceLeft
 	applymovement LOCALID_COVE_LILY_PROGRAMMER, Common_Movement_FaceLeft
@@ -303,7 +307,7 @@ LilycoveCity_CoveLilyMotel_2F_Text_AreYouATrueCharizardFanShort:
 	.string "for yourself!$"
 
 LilycoveCity_CoveLilyMotel_2F_Text_WeNeedToTrain:
-	.string "Me and my CHARIZARDS are going to need\n"
+	.string "Me and my CHARIZARD are going to need\n"
 	.string "to do a lot of training.\p"
 	.string "We're going to become so strong, we'll\n"
 	.string "never lose to anyone ever again!\p"
