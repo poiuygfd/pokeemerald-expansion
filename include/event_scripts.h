@@ -617,6 +617,7 @@ extern const u8 RustboroCity_Gym_EventScript_RoxanneMegaRematch[];
 extern const u8 DewfordTown_Gym_EventScript_BrawlyMegaRematch[];
 extern const u8 MauvilleCity_Gym_EventScript_WattsonMegaRematch[];
 extern const u8 LavaridgeTown_Gym_1F_EventScript_FlanneryMegaRematch[];
+extern const u8 BattleFrontier_ReceptionGate_EventScript_MomBoximpCall[];
 extern const u8 SSTidalCorridor_EventScript_ReachedStepCount[];
 extern const u8 EventScript_FallDownHoleMtPyre[];
 

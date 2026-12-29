@@ -22,6 +22,7 @@ bool32 ShouldDoRoxanneMegaRematchCall(void);
 bool32 ShouldDoBrawlyMegaRematchCall(void);
 bool32 ShouldDoWattsonMegaRematchCall(void);
 bool32 ShouldDoFlanneryMegaRematchCall(void);
+bool32 ShouldDoMomBoximpCall(void);
 bool32 CountSSTidalStep(u16 delta);
 enum SSTidalLocation GetSSTidalLocation(s8 *mapGroup, s8 *mapNum, s16 *x, s16 *y);
 void ShowScrollableMultichoice(void);

@@ -3,7 +3,6 @@
   "name": "MtPyre_6F",
   "layout": "LAYOUT_MT_PYRE_6F",
   "music": "MUS_MT_PYRE",
-  "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_MT_PYRE",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
@@ -53,20 +52,6 @@
       "trainer_sight_or_berry_tree_id": "3",
       "script": "MtPyre_6F_EventScript_Cedric",
       "flag": "0"
-    },
-    {
-      "local_id": "LOCALID_MT_PYRE_EX_TEAM_PLASMA_GRUNT",
-      "graphics_id": "OBJ_EVENT_GFX_MAN_4",
-      "x": 1,
-      "y": 8,
-      "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "MtPyre_6F_EventScript_ExTeamPlasma",
-      "flag": "0"
     }
   ],
   "warp_events": [
@@ -86,5 +71,6 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [],
+  "region": "REGION_HOENN"
 }

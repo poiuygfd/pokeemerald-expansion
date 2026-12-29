@@ -2014,6 +2014,17 @@ MatchCall_BattlePyramidText14::
 	.string "You're an inspiration!\n"
 	.string "See you again!$"
 
+MatchCall_Text_MomBoximpCall::
+	.string "MOM: Hi, {PLAYER}.\p"
+	.string "I'm just calling to let you know\n"
+	.string "that a parcel has arrived for you.\p"
+	.string "I'm not sure who sent it, as it\n"
+	.string "doesn't seem to have a label…\p"
+	.string "I've left it in the corner for now\n"
+	.string "at least, but if you think it is\l"
+	.string "suspicious then just throw it out.\p"
+	.string "Anyway, take care, honey!$"
+
 MatchCall_Text_Mom1::
 	.string "MOM: Your father and you…\n"
 	.string "Everyone is captivated by POKéMON.\p"

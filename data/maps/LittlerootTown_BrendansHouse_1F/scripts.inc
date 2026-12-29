@@ -2,11 +2,13 @@ LittlerootTown_BrendansHouse_1F_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, LittlerootTown_BrendansHouse_1F_OnLoad
 	map_script MAP_SCRIPT_ON_TRANSITION, LittlerootTown_BrendansHouse_1F_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, LittlerootTown_BrendansHouse_1F_OnFrame
+	map_script MAP_SCRIPT_ON_RESUME, LittlerootTown_BrendansHouse_1F_OnResume
 	.byte 0
 
 LittlerootTown_BrendansHouse_1F_OnLoad:
 	call_if_lt VAR_LITTLEROOT_INTRO_STATE, 6, LittlerootTown_BrendansHouse_1F_EventScript_SetMovingBoxes
 	call_if_set FLAG_RECEIVED_RUNNING_SHOES, LittlerootTown_BrendansHouse_1F_EventScript_CheckShowShoesManual
+	call_if_eq VAR_HAS_ENTERED_BATTLE_FRONTIER, 2, LittlerootTown_BrendansHouse_1F_EventScript_SetSuspiciousBox
 	end
 
 LittlerootTown_BrendansHouse_1F_EventScript_SetMovingBoxes::
@@ -23,10 +25,15 @@ LittlerootTown_BrendansHouse_1F_EventScript_ShowRunningShoesManual::
 	setmetatile 3, 7, METATILE_BrendansMaysHouse_BookOnTable, TRUE
 	return
 
+LittlerootTown_BrendansHouse_1F_EventScript_SetSuspiciousBox::
+	setmetatile 6, 2, METATILE_BrendansMaysHouse_MovingBox_Closed, TRUE
+	return
+
 LittlerootTown_BrendansHouse_1F_OnTransition:
 	call_if_eq VAR_LITTLEROOT_INTRO_STATE, 3, LittlerootTown_BrendansHouse_1F_EventScript_MoveMomToDoor
 	call_if_eq VAR_LITTLEROOT_INTRO_STATE, 5, LittlerootTown_BrendansHouse_1F_EventScript_MoveMomToStairs
 	call_if_eq VAR_LITTLEROOT_INTRO_STATE, 6, LittlerootTown_BrendansHouse_1F_EventScript_MoveMomToTV
+	call_if_eq VAR_HAS_ENTERED_BATTLE_FRONTIER, 3, LittlerootTown_BrendansHouse_1F_EventScript_TryShowBoximp
 	end
 
 LittlerootTown_BrendansHouse_1F_EventScript_MoveMomToStairs::
@@ -45,6 +52,24 @@ LittlerootTown_BrendansHouse_1F_EventScript_MoveMomToDoor::
 	setobjectxyperm LOCALID_PLAYERS_HOUSE_1F_DAD, 6, 4
 	setobjectmovementtype LOCALID_PLAYERS_HOUSE_1F_MOM, MOVEMENT_TYPE_FACE_UP
 	return
+
+LittlerootTown_BrendansHouse_1F_EventScript_TryShowBoximp::
+	call_if_set FLAG_CAUGHT_BOXIMP, LittlerootTown_BrendansHouse_1F_EventScript_HideBoximp
+	call_if_unset FLAG_CAUGHT_BOXIMP, LittlerootTown_BrendansHouse_1F_EventScript_ShowBoximp
+	return
+
+LittlerootTown_BrendansHouse_1F_EventScript_ShowBoximp::
+	goto_if_set FLAG_DEFEATED_BOXIMP, Common_EventScript_NopReturn
+	clearflag FLAG_HIDE_BOXIMP_M
+	return
+
+LittlerootTown_BrendansHouse_1F_EventScript_HideBoximp::
+	setflag FLAG_HIDE_BOXIMP_M
+	return
+
+LittlerootTown_BrendansHouse_1F_OnResume:
+	call_if_set FLAG_SYS_CTRL_OBJ_DELETE, PlayersHouse_1F_EventScript_TryRemoveBoximp
+	end
 
 @ Many of the below scripts have no gender check because they assume youre in the correct house
 @ The below SS Ticket script uses Mays house state by accident(?), but theyre both set identically after the intro
@@ -468,3 +493,22 @@ PlayersHouse_1F_Text_WhatColorDidTheySay:
 PlayersHouse_1F_Text_StillUnknownPokemon:
 	.string "MOM: Well, isn't that something!\n"
 	.string "There are still unknown POKéMON.$"
+
+PlayersHouse_1F_Text_OpenSuspiciousBox:
+	.string "It is the suspicious box that MOM\n"
+	.string "called you about.\p"
+	.string "It has no label, nor any indication\n"
+	.string "of origin or sender.\p"
+	.string "Do you want to try and open the box?$"
+
+PlayersHouse_1F_Text_SuspiciousBoxAttacked:
+	.string "You start to open the lid of the box.\p"
+	.string "Suddenly, something inside the box\n"
+	.string "starts to move!\p"
+	.string "The box dwelling creature attacks!$"
+
+PlayersHouse_1F_Text_LeaveSuspiciousBox:
+	.string "Probably safest to leave the box\n"
+	.string "alone.\p"
+	.string "After all, there is no telling what\n"
+	.string "could be inside.$"

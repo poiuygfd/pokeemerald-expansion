@@ -582,6 +582,31 @@ bool32 ShouldDoFlanneryMegaRematchCall(void)
     return TRUE;
 }
 
+bool32 ShouldDoMomBoximpCall(void)
+{
+    if (VarGet(VAR_HAS_ENTERED_BATTLE_FRONTIER) == 1)
+    {
+        switch (gMapHeader.mapType)
+        {
+        case MAP_TYPE_TOWN:
+        case MAP_TYPE_CITY:
+        case MAP_TYPE_ROUTE:
+        case MAP_TYPE_OCEAN_ROUTE:
+            if (++(*GetVarPointer(VAR_MOM_BOXIMP_CALL_STEP_COUNTER)) < 250)
+                return FALSE;
+            break;
+        default:
+            return FALSE;
+        }
+    }
+    else
+    {
+        return FALSE;
+    }
+
+    return TRUE;
+}
+
 u8 GetLinkPartnerNames(void)
 {
     u8 i;

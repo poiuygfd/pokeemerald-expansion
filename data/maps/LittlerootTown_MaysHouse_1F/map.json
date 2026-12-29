@@ -3,7 +3,6 @@
   "name": "LittlerootTown_MaysHouse_1F",
   "layout": "LAYOUT_LITTLEROOT_TOWN_MAYS_HOUSE_1F",
   "music": "MUS_LITTLEROOT",
-  "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_LITTLEROOT_TOWN",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
@@ -109,6 +108,34 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "0x0",
       "flag": "FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_MAY"
+    },
+    {
+      "local_id": "LOCALID_PLAYERS_HOUSE_1F_BOXIMP",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(BOXIMP)",
+      "x": 4,
+      "y": 2,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WALK_IN_PLACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "PlayersHouse_1F_EventScript_Boximp",
+      "flag": "FLAG_HIDE_BOXIMP_F"
+    },
+    {
+      "local_id": "LOCALID_PLAYERS_HOUSE_1F_BOXIMP_HIDDEN",
+      "graphics_id": "OBJ_EVENT_GFX_NINJA_BOY",
+      "x": 4,
+      "y": 2,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_INVISIBLE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "PlayersHouse_1F_EventScript_BoximpHidden",
+      "flag": "FLAG_HIDE_BOXIMP_HIDDEN_F"
     }
   ],
   "warp_events": [
@@ -172,5 +199,6 @@
       "script": "LittlerootTown_MaysHouse_1F_EventScript_MeetRival2"
     }
   ],
-  "bg_events": []
+  "bg_events": [],
+  "region": "REGION_HOENN"
 }

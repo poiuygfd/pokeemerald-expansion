@@ -293,6 +293,26 @@ BattleFrontier_ReceptionGate_EventScript_ExitFrontierPassGuide::
 	release
 	end
 
+BattleFrontier_ReceptionGate_EventScript_MomBoximpCall::
+	lockall
+	pokenavcall MatchCall_Text_MomBoximpCall
+	waitmessage
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, BattleFrontier_ReceptionGate_EventScript_ShowBoxBrendan
+	call_if_eq VAR_RESULT, FEMALE, BattleFrontier_ReceptionGate_EventScript_ShowBoxMay
+	releaseall
+	end
+
+BattleFrontier_ReceptionGate_EventScript_ShowBoxBrendan::
+	clearflag FLAG_HIDE_BOXIMP_HIDDEN_M
+	setvar VAR_HAS_ENTERED_BATTLE_FRONTIER, 2
+	return
+
+BattleFrontier_ReceptionGate_EventScript_ShowBoxMay::
+	clearflag FLAG_HIDE_BOXIMP_HIDDEN_F
+	setvar VAR_HAS_ENTERED_BATTLE_FRONTIER, 4
+	return
+
 BattleFrontier_ReceptionGate_Text_FirstTimeHereThisWay:
 	.string "Is it your first time here?\n"
 	.string "Please step this way!$"

@@ -2,11 +2,13 @@ LittlerootTown_MaysHouse_1F_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, LittlerootTown_MaysHouse_1F_OnLoad
 	map_script MAP_SCRIPT_ON_TRANSITION, LittlerootTown_MaysHouse_1F_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, LittlerootTown_MaysHouse_1F_OnFrame
+	map_script MAP_SCRIPT_ON_RESUME, LittlerootTown_MaysHouse_1F_OnResume
 	.byte 0
 
 LittlerootTown_MaysHouse_1F_OnLoad:
 	call_if_lt VAR_LITTLEROOT_INTRO_STATE, 6, LittlerootTown_MaysHouse_1F_EventScript_SetMovingBoxes
 	call_if_set FLAG_RECEIVED_RUNNING_SHOES, LittlerootTown_MaysHouse_1F_EventScript_CheckShowShoesManual
+	call_if_eq VAR_HAS_ENTERED_BATTLE_FRONTIER, 4, LittlerootTown_MaysHouse_1F_EventScript_SetSuspiciousBox
 	end
 
 LittlerootTown_MaysHouse_1F_EventScript_SetMovingBoxes::
@@ -23,10 +25,15 @@ LittlerootTown_MaysHouse_1F_EventScript_ShowRunningShoesManual::
 	setmetatile 6, 7, METATILE_BrendansMaysHouse_BookOnTable, TRUE
 	return
 
+LittlerootTown_MaysHouse_1F_EventScript_SetSuspiciousBox::
+	setmetatile 4, 2, METATILE_BrendansMaysHouse_MovingBox_Closed, TRUE
+	return
+
 LittlerootTown_MaysHouse_1F_OnTransition:
 	call_if_eq VAR_LITTLEROOT_INTRO_STATE, 3, LittlerootTown_MaysHouse_1F_EventScript_MoveMomToDoor
 	call_if_eq VAR_LITTLEROOT_INTRO_STATE, 5, LittlerootTown_MaysHouse_1F_EventScript_MoveMomToStairs
 	call_if_eq VAR_LITTLEROOT_INTRO_STATE, 6, LittlerootTown_MaysHouse_1F_EventScript_MoveMomToTV
+	call_if_eq VAR_HAS_ENTERED_BATTLE_FRONTIER, 5, LittlerootTown_MaysHouse_1F_EventScript_TryShowBoximp
 	end
 
 LittlerootTown_MaysHouse_1F_EventScript_MoveMomToStairs::
@@ -45,6 +52,24 @@ LittlerootTown_MaysHouse_1F_EventScript_MoveMomToDoor::
 	setobjectxyperm LOCALID_PLAYERS_HOUSE_1F_DAD, 4, 4
 	setobjectmovementtype LOCALID_PLAYERS_HOUSE_1F_MOM, MOVEMENT_TYPE_FACE_UP
 	return
+
+LittlerootTown_MaysHouse_1F_EventScript_TryShowBoximp::
+	call_if_set FLAG_CAUGHT_BOXIMP, LittlerootTown_MaysHouse_1F_EventScript_HideBoximp
+	call_if_unset FLAG_CAUGHT_BOXIMP, LittlerootTown_MaysHouse_1F_EventScript_ShowBoximp
+	return
+
+LittlerootTown_MaysHouse_1F_EventScript_ShowBoximp::
+	goto_if_set FLAG_DEFEATED_BOXIMP, Common_EventScript_NopReturn
+	clearflag FLAG_HIDE_BOXIMP_F
+	return
+
+LittlerootTown_MaysHouse_1F_EventScript_HideBoximp::
+	setflag FLAG_HIDE_BOXIMP_F
+	return
+
+LittlerootTown_MaysHouse_1F_OnResume:
+	call_if_set FLAG_SYS_CTRL_OBJ_DELETE, PlayersHouse_1F_EventScript_TryRemoveBoximp
+	end
 
 @ Many of the below scripts have no gender check because they assume youre in the correct house
 LittlerootTown_MaysHouse_1F_OnFrame:

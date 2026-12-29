@@ -81,9 +81,9 @@
 #define FLAG_DEFEATED_REGITUBE              0x3B // Regitube Flags
 #define FLAG_CAUGHT_REGITUBE                0x3C
 #define FLAG_HIDE_REGITUBE                  0x3D
-#define FLAG_DEFEATED_MEWTWO_E              0x3E // Mewtwo Flags
-#define FLAG_CAUGHT_MEWTWO_E                0x3F
-#define FLAG_HIDE_MEWTWO_E                  0x40
+#define FLAG_DEFEATED_BOXIMP                0x3E // Boximp Flags
+#define FLAG_CAUGHT_BOXIMP                  0x3F
+#define FLAG_HIDE_BOXIMP_M                  0x40
 #define FLAG_DEFEATED_ZACIAN                0x41 // Zacian Flags
 #define FLAG_CAUGHT_ZACIAN                  0x42
 #define FLAG_HIDE_ZACIAN                    0x43
@@ -94,8 +94,8 @@
 #define FLAG_CAUGHT_URSALUNA_BM             0x48
 #define FLAG_HIDE_URSALUNA_BM               0x49
 #define FLAG_RECEIVED_POIPOLE               0x4A // Poipole Flag
-#define FLAG_RECEIVED_GENESECT              0x4B // Genesect Flag
-#define FLAG_UNUSED_0x04C                   0x4C // Unused Flag
+#define FLAG_HIDE_BOXIMP_F                  0x4B
+#define FLAG_HIDE_BOXIMP_HIDDEN_F           0x4C
 
 // DexNav Flags
 #define FLAG_DEXNAV_SEARCHING               0x4D
@@ -109,7 +109,7 @@
 #define FLAG_LEGENDARIES_IN_SOOTOPOLIS           0x53
 #define FLAG_BRINEY_STEERING_BOAT                0x54
 
-#define FLAG_UNUSED_0x055                    0x55  // Unused Flag
+#define FLAG_HIDE_BOXIMP_HIDDEN_M                0x55
 
 #define FLAG_HIDE_CONTEST_POKE_BALL          0x56  // Always set after new game, object it hides is added directly
 #define FLAG_MET_RIVAL_MOM                   0x57
@@ -665,7 +665,7 @@
 #define FLAG_HIDE_LEAF  0x267 // Hide Leaf in Lounge until defeated
 #define FLAG_HIDE_RED  0x268 // Hide Red in Lounge until defeated
 #define FLAG_HIDE_VICTORY_ROAD_VITO  0x269 // Hide Vito in Victory Road
-#define FLAG_UNUSED_0x26A  0x26A
+#define FLAG_UNUSED_0x26A  0x26A // Unused Flag
 #define FLAG_DEWFORD_NPC_TRADE_COMPLETED  0x26B // Dewford Fletchling Trade
 #define FLAG_TUFFNOOK_NPC_TRADE_COMPLETED  0x26C // Tuffnook Munchlax Trade
 #define FLAG_MET_GAVIN  0x26D // Met Gavin from Gavin's Gems
@@ -1276,7 +1276,7 @@
 #define FLAG_HIDE_GAME_CORNER_LOADED_DICE_MAN                       0x4C6 // Loaded Dice Gift (Appears after 4 Badges)
 #define FLAG_RECEIVED_LOADED_DICE                                   0x4C7 // Received Loaded Dice Gift
 #define FLAG_HIDDEN_ITEM_GAVINS_GEMS_HARD_STONE                     0x4C8 // Hidden Hard Stone
-#define FLAG_HIDDEN_ITEM_ALTERING_CAVE_BERSERK_GENE                 0x4C9 // Hidden Berserk Gene
+#define FLAG_UNUSED_0x4C9                                           0x4C9 // Unused Flag
 #define FLAG_RECEIVED_OVAL_CHARM                                    0x4CA // Received Oval Charm
 #define FLAG_RECEIVED_HI_TECH_EARBUDS                               0x4CB // Received Hi Tech Earbuds
 #define FLAG_HIDDEN_ITEM_ROUTE_110_ELECTRIC_SEED                    0x4CC // Hidden Electric Seed

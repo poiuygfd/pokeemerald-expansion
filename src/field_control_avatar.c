@@ -822,6 +822,11 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
             ScriptContext_SetupScript(LavaridgeTown_Gym_1F_EventScript_FlanneryMegaRematch);
             return TRUE;
         }
+        if (ShouldDoMomBoximpCall() == TRUE)
+        {
+            ScriptContext_SetupScript(BattleFrontier_ReceptionGate_EventScript_MomBoximpCall);
+            return TRUE;
+        }
     }
 
     if (SafariZoneTakeStep() == TRUE)

@@ -41,6 +41,7 @@ EverGrandeCity_HallOfFame_EventScript_ResetDefeatedEventLegendaries::
 	clearflag FLAG_DEFEATED_ZACIAN
 	clearflag FLAG_DEFEATED_ZAMAZENTA
 	clearflag FLAG_DEFEATED_MELOETTA
+	clearflag FLAG_DEFEATED_BOXIMP
 	return
 
 EverGrandeCity_HallOfFame_EventScript_SetDesertUnderpassCommentReady::

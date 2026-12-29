@@ -1,3 +1,85 @@
+PlayersHouse_1F_EventScript_TryRemoveBoximp::
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, Common_EventScript_NopReturn
+	removeobject LOCALID_PLAYERS_HOUSE_1F_BOXIMP
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, PlayersHouse_1F_EventScript_RemoveBoxTileBrendan
+	call_if_eq VAR_RESULT, FEMALE, PlayersHouse_1F_EventScript_RemoveBoxTileMay
+	return
+
+PlayersHouse_1F_EventScript_BoximpHidden::
+	lock
+	msgbox PlayersHouse_1F_Text_OpenSuspiciousBox, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PlayersHouse_1F_EventScript_IgnoreBox
+	msgbox PlayersHouse_1F_Text_SuspiciousBoxAttacked, MSGBOX_DEFAULT
+	closemessage
+	removeobject LOCALID_PLAYERS_HOUSE_1F_BOXIMP_HIDDEN
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, PlayersHouse_1F_EventScript_UnhideBoximpBrendan
+	call_if_eq VAR_RESULT, FEMALE, PlayersHouse_1F_EventScript_UnhideBoximpMay
+	goto PlayersHouse_1F_EventScript_BoximpBattle
+	end
+
+PlayersHouse_1F_EventScript_IgnoreBox::
+	msgbox PlayersHouse_1F_Text_LeaveSuspiciousBox, MSGBOX_DEFAULT
+	release
+	end
+
+PlayersHouse_1F_EventScript_UnhideBoximpBrendan::
+	setvar VAR_HAS_ENTERED_BATTLE_FRONTIER, 3
+	return
+
+PlayersHouse_1F_EventScript_UnhideBoximpMay::
+	setvar VAR_HAS_ENTERED_BATTLE_FRONTIER, 5
+	return
+
+PlayersHouse_1F_EventScript_RemoveBoxTileBrendan::
+	setmetatile 6, 2, METATILE_BrendansMaysHouse_Floor, FALSE
+	special DrawWholeMapView
+	return
+
+PlayersHouse_1F_EventScript_RemoveBoxTileMay::
+	setmetatile 4, 2, METATILE_BrendansMaysHouse_Floor, FALSE
+	special DrawWholeMapView
+	return
+
+PlayersHouse_1F_EventScript_Boximp::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_BOXIMP, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+PlayersHouse_1F_EventScript_BoximpBattle::
+	setwildbattle SPECIES_BOXIMP, 50
+	setflag FLAG_SYS_CTRL_OBJ_DELETE
+	special BattleSetup_StartLegendaryBattle
+	clearflag FLAG_SYS_CTRL_OBJ_DELETE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, PlayersHouse_1F_EventScript_DefeatedBoximp
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, PlayersHouse_1F_EventScript_RanFromBoximp
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, PlayersHouse_1F_EventScript_RanFromBoximp
+	setflag FLAG_CAUGHT_BOXIMP
+	release
+	end
+
+PlayersHouse_1F_EventScript_DefeatedBoximp::
+	setflag FLAG_DEFEATED_BOXIMP
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, PlayersHouse_1F_EventScript_RemoveBoxTileBrendan
+	call_if_eq VAR_RESULT, FEMALE, PlayersHouse_1F_EventScript_RemoveBoxTileMay
+	setvar VAR_0x8004, SPECIES_BOXIMP
+	goto Common_EventScript_LegendaryFlewAway
+	end
+
+PlayersHouse_1F_EventScript_RanFromBoximp::
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, PlayersHouse_1F_EventScript_RemoveBoxTileBrendan
+	call_if_eq VAR_RESULT, FEMALE, PlayersHouse_1F_EventScript_RemoveBoxTileMay
+	setvar VAR_0x8004, SPECIES_BOXIMP
+	goto Common_EventScript_LegendaryFlewAway
+	end
+
 PlayersHouse_2F_EventScript_BlockStairsUntilClockIsSet::
 	setvar VAR_LITTLEROOT_INTRO_STATE, 5
 	return
